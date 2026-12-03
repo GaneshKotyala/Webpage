@@ -1,0 +1,13 @@
+# local-only
+_backup/
+pixelforge-website/
+pixelforge-website.zip
+.claude/
+# build and dependencies
+node_modules/
+dist/
+*.tsbuildinfo
+*.local
+# raw image sources (re-creatable with the scripts)
+assets-src/
+pixelforge-lab/research/unsplash/

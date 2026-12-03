@@ -1,0 +1,271 @@
+{
+ "_legend": "obs = seen in our captures (screenshots at 1440x900 top / +1100px / +2700px, 390px mobile, DOM and font probes). inf = inferred or from general knowledge of the site, not verified in this session.",
+ "locomotive": {
+  "obs": "Served a Cloudflare bot-verification page to our headless browser. Not bypassed, not assessed.",
+  "learn": ""
+ },
+ "activetheory": {
+  "obs": "Full-screen dark WebGL scene (glass ring in particles) with a 'browser not supported' notice under headless rendering. Single tiny h1.",
+  "learn": "Spectacle-first; the site is the demo. Shows the cost: when WebGL fails, there is nothing else on screen."
+ },
+ "basic": {
+  "obs": "Near-empty light-grey screen with a circular 'Watch reel' button; content arrives later on scroll. Custom-font grotesk (SctoGroteskA). Custom cursor detected.",
+  "learn": "Restraint at the top works only when the reel is world-class. For an SMB audience an empty first screen reads as 'nothing here'."
+ },
+ "pentagram": {
+  "obs": "Dense mosaic of real project imagery from the first pixel, big project title bottom-left, a filterable 'We design ... for ...' sentence control. Plain typeface throughout. Many videos (24).",
+  "learn": "Work as the hero. The sentence-builder filter is a great pattern for a service index ('We build [shops] for [restaurants]')."
+ },
+ "collins": {
+  "obs": "Paper-white, centred serif statement 'Rewrite your worth.', a playful illustrated work grid below. Graphik + Portrait (Commercial Type).",
+  "learn": "One confident sentence, then let colourful work break the calm. Shows a serif + grotesk pairing done with restraint."
+ },
+ "obys": {
+  "obs": "Black screen with a loader at capture time.",
+  "learn": "Long preloaders hide content; we avoid a loader entirely."
+ },
+ "lusion": {
+  "obs": "Loader with a 3D object, then WebGL hero (three.js detected), split-text spans, Aeonik + mono labels.",
+  "learn": "Mono labels as a technical voice alongside a clean sans. 3D as identity, but the loader cost is real."
+ },
+ "14islands": {
+  "obs": "Clean white, large sentence-case statement, then a large rounded media block. Lenis smooth scroll and three.js detected.",
+  "learn": "Calm statement + one big media frame. Smooth-scroll libraries are common at this tier; we choose native scroll for accessibility."
+ },
+ "dogstudio": {
+  "obs": "Dark navy WebGL scene, GSAP detected; content minimal at top.",
+  "learn": "Moody 3D works for entertainment brands; weak fit for a practical SMB offer."
+ },
+ "cuberto": {
+  "obs": "Centred 'Digital design & development agency' headline, service cards with dark gradients, Suisse Intl, custom cursor, Lenis.",
+  "learn": "Clear positioning line is good. The services-as-dark-cards pattern is now generic."
+ },
+ "instrument": {
+  "obs": "Full-width wordmark in an ultra-heavy display face, video below. Uses its own Instrument Sans/Serif families.",
+  "learn": "A wordmark set edge to edge is a strong identity move; the same family (Instrument Serif) was used in our current site, so it no longer differentiates us."
+ },
+ "koto": {
+  "obs": "Dark loading state with small 'We're Koto' text; custom typeface family including a mono (gtKotoheim).",
+  "learn": "A proprietary type family is the identity. Not affordable for us; a distinctive variable open-source family is the realistic equivalent."
+ },
+ "studiodumbar": {
+  "obs": "Full-bleed video work on black, Neue Haas, GSAP + ScrollTrigger + Lenis detected.",
+  "learn": "Motion-identity studio: type and motion carry the brand."
+ },
+ "experimentaljetset": {
+  "obs": "Swiss archive layout, Helvetica + Courier, single words ('time', 'word', 'space') placed on a white field beside black-and-white photography.",
+  "learn": "Typographic purity and the grid as a visible system. Mono for metadata."
+ },
+ "manual": {
+  "obs": "Large serif-like statement (ABC Oracle) on off-white, very little else at the top.",
+  "learn": "A plain-language positioning sentence at display size."
+ },
+ "lopez": {
+  "obs": "Indian branding studio. Black video hero, Acumin + Fira Sans; video unavailable in headless.",
+  "learn": "Local reference point: video-led and dark, fairly conventional structure."
+ },
+ "elephant": {
+  "obs": "Indian studio. Dark navy hero with a video that failed to play in headless, Syne display font.",
+  "learn": "Another Indian studio relying on video; when it fails the hero is empty. Our hero must work without media autoplay."
+ },
+ "brunosimon": {
+  "obs": "Full WebGL game world (three.js) at load.",
+  "learn": "The portfolio as a toy. Memorable, but the 3D is the product; not transferable to a services business."
+ },
+ "snellenberg": {
+  "obs": "Huge marquee name crossing a portrait, small pill badges, GSAP + ScrollTrigger + Locomotive + Barba detected.",
+  "learn": "Marquee type plus portrait is now a widely copied template; avoid."
+ },
+ "noguier": {
+  "obs": "Black, oversized serif word ('Fun'), 3D-tilted project card (WebGL canvas), vertical project index.",
+  "learn": "Big serif word + one tilted media plane: memorable, but needs a single strong image per project."
+ },
+ "spline": {
+  "obs": "Black SaaS hero, Spline Sans + Geist + Geist Mono, three.js canvases, prompt box UI.",
+  "learn": "Product UI as the hero; mono for technical labels."
+ },
+ "jacquemus": {
+  "obs": "Blocked automated access (page body shows a blocked notice). Not assessed.",
+  "learn": ""
+ },
+ "bottega": {
+  "obs": "Access Denied (Akamai) to headless browser. Not assessed.",
+  "learn": ""
+ },
+ "therow": {
+  "obs": "Black-and-white full-bleed portrait, tiny navigation, Basic Commercial, Shopify. Very little type.",
+  "learn": "Photography quality is the entire brand. One subject, one tone, huge scale."
+ },
+ "lemaire": {
+  "obs": "Two-up full-bleed street photography with tiny 'After hours' caption, Brown + Garamond, Shopify.",
+  "learn": "Editorial diptychs; caption small, image large. Good model for ATELIER 09 art direction."
+ },
+ "toteme": {
+  "obs": "Split hero: close portrait + product detail, custom Toteme Sans; cookie dialog over the hero.",
+  "learn": "Product-and-person pairing. Note how consent dialogs dominate first impressions on EU sites."
+ },
+ "ssense": {
+  "obs": "Cloudflare bot verification. Not assessed.",
+  "learn": ""
+ },
+ "acne": {
+  "obs": "Two full-height fashion portraits behind a giant wordmark, Helvetica Now; consent dialog.",
+  "learn": "Wordmark over image at full width."
+ },
+ "aesop": {
+  "obs": "Cloudflare bot verification. Not assessed.",
+  "learn": ""
+ },
+ "byredo": {
+  "obs": "Wordmark centred over a dark atmospheric photo, custom sans.",
+  "learn": "Mood photography with a single centred mark."
+ },
+ "teenage": {
+  "obs": "Grid of white embossed 3D-rendered objects in numbered cells (an advent calendar), tiny icon navigation, proprietary type.",
+  "learn": "The grid as a playful object system; numbering as interface. Closest in spirit to a 'pixel/cell' idea."
+ },
+ "nothing": {
+  "obs": "Monochrome product macro photography, Geist + NType82 + Ndot (dot-matrix display face), Lenis, custom cursor; region dialog.",
+  "learn": "A dot-matrix face as brand signature. Pixel language works when it is crafted, not retro."
+ },
+ "frama": {
+  "obs": "Product grid on warm grey, Univers; shipping-destination modal on load.",
+  "learn": "Quiet commerce grid; small objects, generous space."
+ },
+ "hay": {
+  "obs": "Bold colour-blocked product still life (red + check), Neue Helvetica + New Baskerville.",
+  "learn": "Colour fields as backdrops for product photography."
+ },
+ "big": {
+  "obs": "Index of projects as small thumbnails with icon markers and tiny captions, Everett, Lenis.",
+  "learn": "Index-as-homepage for a large body of work."
+ },
+ "olsonkundig": {
+  "obs": "Dark full-bleed video with a plain-language statement bottom-left, Inter.",
+  "learn": "Statement + atmosphere; simple and confident."
+ },
+ "snohetta": {
+  "obs": "Light grey large statement 'Snøhetta is a global transdisciplinary practice...', image strip below, custom Dovre face.",
+  "learn": "Positioning sentence first, then imagery."
+ },
+ "pawson": {
+  "obs": "Almost empty white field, pale architectural image, tiny nav, Univers Next.",
+  "learn": "Minimalism as identity; would read as empty for our audience."
+ },
+ "studiomumbai": {
+  "obs": "White page with a single satellite image of Mumbai and red address text.",
+  "learn": "Radical restraint from an Indian practice; place as identity."
+ },
+ "pudding": {
+  "obs": "Illustrated editorial grid of stories, Atlas Grotesk + Atlas Typewriter + Gooper SemiCondensed.",
+  "learn": "Each story has its own visual; a strong system holds them together. Good model for showing five different concept sites."
+ },
+ "cereal": {
+  "obs": "Showed a client-side application error in our capture.",
+  "learn": "Not assessed."
+ },
+ "polestar": {
+  "obs": "Region selector + consent dialog; Polestar Unica.",
+  "learn": "Not assessed beyond the gate."
+ },
+ "indianaccent": {
+  "obs": "Indian restaurant group. Cream page, centred logo, one large evening photograph of the restaurant, city links, Futura.",
+  "learn": "Typical Indian hospitality site: one image, little information. Our concept Solène Table already does more (menu, hours, request)."
+ },
+ "linear": {
+  "obs": "Dark UI, sentence-case headline, real product UI as the hero image; scrolled view shows a customer-logo strip and a bold mixed-weight sentence.",
+  "learn": "Show the real product as the hero picture. Two-tone sentence (bold lead, grey continuation) is a strong typographic device."
+ },
+ "vercel": {
+  "obs": "White, single black triangle as the hero graphic, tiny Geist type, logo strip at the bottom of the first screen.",
+  "learn": "One geometric mark as the picture; extreme restraint backed by a precise grid."
+ },
+ "stripe": {
+  "obs": "Animated colour ribbon (gradient) on the right, two-tone headline, logo strip.",
+  "learn": "The animated gradient is iconic but heavily imitated; avoid."
+ },
+ "raycast": {
+  "obs": "Dark, centred headline, a download button, small mono meta under it.",
+  "learn": "Clean, conventional SaaS layout."
+ },
+ "framer": {
+  "obs": "Black, all-caps condensed display headline, glowing chat input box (AI builder).",
+  "learn": "Condensed caps display + product UI. Shows how fast agency/SaaS sites converge on dark + glow."
+ },
+ "itsnicethat": {
+  "obs": "Editorial header with three mastheads, article cards with thumbnails, cookie bar.",
+  "learn": "Editorial density; clear content hierarchy."
+ },
+ "kinfolk": {
+  "obs": "Centred serif 'Issue 61 The Play Issue' over a single magazine cover image, lots of white.",
+  "learn": "Magazine-cover logic: one object, centred, generous margins."
+ },
+ "airpods": {
+  "obs": "White, isolated product render, large two-line headline bottom-left, sticky sub-nav with Buy; scrolled view shows a dancer silhouette with a sound halo.",
+  "learn": "Product storytelling in chapters; one claim per screen."
+ },
+ "porsche": {
+  "obs": "Full-bleed dark car image, large light sans headline bottom-left.",
+  "learn": "Classic automotive hero."
+ },
+ "leica": {
+  "obs": "Full-bleed product-in-hand photograph, big sans headline, pill selectors, consent dialog.",
+  "learn": "Product in use, photographed beautifully, beats isolated product shots."
+ },
+ "noma": {
+  "obs": "Dark green field, small 'Copenhagen 2026-2027 / Book a table' in the lower left, newsletter form; consent bar.",
+  "learn": "Restaurant site reduced to one action: reservations."
+ },
+ "aman": {
+  "obs": "Consent dialog over a video player that failed headlessly.",
+  "learn": "Not assessed beyond the gate."
+ },
+ "acehotel": {
+  "obs": "Cloudflare bot verification. Not assessed.",
+  "learn": ""
+ },
+ "emp": {
+  "obs": "Grey field, centred logotype, centred single dish photographed from above in a white plate.",
+  "learn": "Hospitality restraint; one perfect image."
+ },
+ "nealfun": {
+  "obs": "Cloudflare bot verification. Not assessed.",
+  "learn": ""
+ },
+ "shopifyeditions": {
+  "obs": "A single short line on a grey field at capture time (intro animation).",
+  "learn": "Editions sites stage a sequence; not observable in a still."
+ },
+ "igloo": {
+  "obs": "Loading state on a grey field at capture time.",
+  "learn": "Heavy WebGL experience; not observable headlessly beyond the loader."
+ },
+ "abeto": {
+  "obs": "WebGL scene loading (white/teal shapes) at capture time.",
+  "learn": "Interactive 3D storytelling; first frame was mostly loading."
+ },
+ "olivierlarose": {
+  "obs": "Centred all-caps display serif with ornamental star glyphs, tiny corner metadata in mono.",
+  "learn": "Typographic ornament as identity; corner metadata framing the page like a printed sheet."
+ },
+ "rauno": {
+  "obs": "Light grey field, white card with a big two-colour sentence bio overlapping a bright yellow circle, a pointer-following crosshair. Very small site chrome.",
+  "learn": "Personality from one bold colour shape and a well-set sentence. Proof that minimal can still be memorable."
+ },
+ "klim": {
+  "obs": "A full-bleed flat orange-red colour field, tiny nav.",
+  "learn": "A single flat colour field as a confident first screen."
+ },
+ "fontshare": {
+  "obs": "Pale yellow app UI, giant 'Satoshi' specimen in a list of fonts. Licence page read in full (ITF FFL 2.0).",
+  "learn": "Free for commercial use and self-hosting, but forbids subsetting/format conversion and handing fonts to third parties (agencies, contractors). Awkward for an agency that builds sites for clients."
+ },
+ "pangram": {
+  "obs": "Large specimen cards: a display serif ('Altera') over a patterned illustration, then a landscape photo behind a heavy grotesk ('Neue Gstaad'). Neue Montreal for UI.",
+  "learn": "Type specimens as hero imagery; commercial licences (paid per use) rule them out for a client-site toolkit."
+ },
+ "itf": {
+  "obs": "Grey page with visible vertical grid lines, a large serif sentence with underlined links ('fonts for Indian and Latin scripts'), specimen carousel below. Loads many of its own families (Begum, Caravel, Kohinoor, Duplet).",
+  "learn": "An Indian foundry's own site shows the visible grid + editorial serif voice. Its Indic-script families are a future option for bilingual client sites (commercial licences)."
+ }
+}

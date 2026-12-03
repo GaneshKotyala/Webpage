@@ -1,0 +1,834 @@
+[
+ {
+  "id": "snellenberg",
+  "url": "https://dennissnellenberg.com",
+  "cat": "Portfolio",
+  "ok": true,
+  "status": 200,
+  "dcl": 1636,
+  "finalUrl": "https://dennissnellenberg.com/",
+  "info": {
+   "title": "Dennis Snellenberg • Freelance Designer & Developer",
+   "h1": {
+    "text": "Dennis Snellenberg —",
+    "font": "\"Dennis Sans\", sans-serif",
+    "size": "216px",
+    "weight": "450",
+    "lh": "216px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)"
+   },
+   "h2": {
+    "text": "Hello",
+    "font": "\"Dennis Sans\", sans-serif",
+    "size": "54px",
+    "weight": "450",
+    "lh": "57.51px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)"
+   },
+   "body": {
+    "text": "View",
+    "font": "\"Dennis Sans\", sans-serif",
+    "size": "0px",
+    "weight": "450",
+    "lh": "0px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)"
+   },
+   "bodyBg": "rgb(28, 29, 32)",
+   "htmlBg": "rgb(28, 29, 32)",
+   "fontsLoaded": [
+    "Dennis Sans"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 1,
+   "signals": {
+    "gsap": true,
+    "scrollTrigger": true,
+    "lenis": false,
+    "locomotive": true,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": true,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl",
+    "gsap",
+    "gsap",
+    "gsap",
+    "barba"
+   ],
+   "docH": 900,
+   "navLinks": [
+    "©\nCode byDennis\nSnellenberg",
+    "Work",
+    "About",
+    "Contact"
+   ]
+  },
+  "fontFiles": [
+   "NeueMontreal-Regular.otf"
+  ],
+  "reqs": 23,
+  "kb": 652,
+  "mobileOk": true
+ },
+ {
+  "id": "olivierlarose",
+  "url": "https://olivierlarose.com",
+  "cat": "Portfolio",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://olivierlarose.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://olivierlarose.com/"
+ },
+ {
+  "id": "rauno",
+  "url": "https://rauno.me",
+  "cat": "Portfolio / minimal",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://rauno.me/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://rauno.me/"
+ },
+ {
+  "id": "igloo",
+  "url": "https://igloo.inc",
+  "cat": "Experimental WebGL",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://igloo.inc/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://igloo.inc/"
+ },
+ {
+  "id": "abeto",
+  "url": "https://messenger.abeto.co",
+  "cat": "Experimental WebGL",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://messenger.abeto.co/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://messenger.abeto.co/"
+ },
+ {
+  "id": "shopifyeditions",
+  "url": "https://www.shopify.com/editions",
+  "cat": "Interactive storytelling / SaaS",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.shopify.com/editions",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.shopify.com/editions"
+ },
+ {
+  "id": "dogstudio",
+  "url": "https://dogstudio.co",
+  "cat": "Creative agency / WebGL",
+  "ok": true,
+  "status": 200,
+  "dcl": 2498,
+  "finalUrl": "https://dogstudio.co/",
+  "info": {
+   "title": "Dogstudio. Multidisciplinary Creative Studio.",
+   "h1": {
+    "text": "Dogstudio",
+    "font": "Heebo, Helvetica, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "29.4px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)"
+   },
+   "h2": {
+    "text": "We Make Good Shit",
+    "font": "Heebo, Helvetica, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "29.4px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)"
+   },
+   "body": {
+    "text": "W e M a k e G o o d S h i t",
+    "font": "\"GT Sectra Display\", Times, Georgia, serif",
+    "size": "120px",
+    "weight": "700",
+    "lh": "107px",
+    "ls": "-4.8px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "bodyBg": "rgb(19, 20, 25)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Heebo",
+    "GT Sectra Display",
+    "Gilroy"
+   ],
+   "canvases": 1,
+   "bigCanvases": 1,
+   "videos": 0,
+   "imgs": 13,
+   "signals": {
+    "gsap": true,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl",
+    "ogl",
+    "ogl"
+   ],
+   "docH": 3800,
+   "navLinks": []
+  },
+  "fontFiles": [
+   "Heebo-Regular.woff2",
+   "Heebo-Light.woff2",
+   "Gilroy-Bold.woff2",
+   "Heebo-Thin.woff2",
+   "Heebo-Medium.woff2",
+   "GTSectraDisplay-Regular.woff2",
+   "Gilroy-Medium.woff2",
+   "GTSectraDisplay-Bold.woff2"
+  ],
+  "reqs": 62,
+  "kb": 7406,
+  "mobileOk": true
+ },
+ {
+  "id": "lemaire",
+  "url": "https://www.lemaire.fr",
+  "cat": "Luxury fashion",
+  "ok": true,
+  "status": 200,
+  "dcl": 19247,
+  "finalUrl": "https://www.lemaire.fr/",
+  "info": {
+   "title": "Official Online Store | LEMAIRE",
+   "h1": {
+    "text": "Official Online Store | LEMAIRE",
+    "font": "BrownStd, sans-serif",
+    "size": "24px",
+    "weight": "400",
+    "lh": "31.2px",
+    "ls": "0.6px",
+    "color": "rgb(16, 10, 13)"
+   },
+   "h2": {
+    "text": "AFTER HOURS",
+    "font": "BrownStd",
+    "size": "24px",
+    "weight": "400",
+    "lh": "28.8px",
+    "ls": "1.44px",
+    "color": "rgb(253, 251, 249)"
+   },
+   "body": {
+    "text": "Would you like to update your shipping country?",
+    "font": "EBGaramond, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)"
+   },
+   "bodyBg": "rgb(253, 251, 249)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "BrownStd",
+    "GaramondPremrPro"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 74,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": true,
+    "barba": false,
+    "cursorNone": true,
+    "swiper": true,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl",
+    "ogl",
+    "swiper",
+    "swiper",
+    "ogl",
+    "ogl",
+    "ogl",
+    "ogl"
+   ],
+   "docH": 5239,
+   "navLinks": [
+    "Cart (0)\n        0 items",
+    "ALESSI | LEMAIRE",
+    "OBJECTS",
+    "GIFTS",
+    "STORES",
+    "ABOUT",
+    "CART (0)\n0 ITEMS",
+    "MY ACCOUNT"
+   ]
+  },
+  "fontFiles": [
+   "BrownStd-Regular.woff2",
+   "GaramondPremrPro.woff2"
+  ],
+  "reqs": 327,
+  "kb": 4488,
+  "mobileOk": true
+ },
+ {
+  "id": "ssense",
+  "url": "https://www.ssense.com",
+  "cat": "Premium e-commerce",
+  "ok": true,
+  "status": 403,
+  "dcl": 688,
+  "finalUrl": "https://www.ssense.com/",
+  "info": {
+   "title": "Just a moment...",
+   "h1": {
+    "text": "www.ssense.com",
+    "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neu",
+    "size": "40px",
+    "weight": "600",
+    "lh": "50px",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)"
+   },
+   "h2": {
+    "text": "Performing security verification",
+    "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neu",
+    "size": "24px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)"
+   },
+   "body": {
+    "text": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifie",
+    "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neu",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)"
+   },
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 1,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 900,
+   "navLinks": []
+  },
+  "fontFiles": [],
+  "reqs": 15,
+  "kb": 4,
+  "mobileOk": true
+ },
+ {
+  "id": "aesop",
+  "url": "https://www.aesop.com",
+  "cat": "Premium e-commerce",
+  "ok": true,
+  "status": 403,
+  "dcl": 1467,
+  "finalUrl": "https://www.aesop.com/",
+  "info": {
+   "title": "Just a moment...",
+   "h1": {
+    "text": "www.aesop.com",
+    "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neu",
+    "size": "40px",
+    "weight": "600",
+    "lh": "50px",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)"
+   },
+   "h2": {
+    "text": "Performing security verification",
+    "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neu",
+    "size": "24px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)"
+   },
+   "body": {
+    "text": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifie",
+    "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neu",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)"
+   },
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 1,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 900,
+   "navLinks": []
+  },
+  "fontFiles": [],
+  "reqs": 10,
+  "kb": 0,
+  "mobileOk": true
+ },
+ {
+  "id": "byredo",
+  "url": "https://www.byredo.com",
+  "cat": "Premium e-commerce",
+  "ok": true,
+  "status": 200,
+  "dcl": 3577,
+  "finalUrl": "https://www.byredo.com/eu_en",
+  "info": {
+   "title": "BYREDO Official Website | Perfumes, Candles & Body Care",
+   "h1": null,
+   "h2": {
+    "text": "CUSTOMER SERVICES",
+    "font": "byredoSans, \"byredoSans Fallback\", sans-serif",
+    "size": "12px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "0.3px",
+    "color": "rgb(77, 86, 79)"
+   },
+   "body": {
+    "text": "STAY IN THE KNOW",
+    "font": "byredoSans, \"byredoSans Fallback\", sans-serif",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16px",
+    "ls": "0.3px",
+    "color": "rgb(77, 86, 79)"
+   },
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "byredoSans"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 1,
+   "imgs": 37,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": true,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": true,
+    "swiper": true,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl",
+    "ogl"
+   ],
+   "docH": 1420,
+   "navLinks": [
+    "ACCOUNT",
+    "WISHLIST",
+    "Holiday SelectionNew",
+    "La Grande DécouverteNew",
+    "A MIDWINTER’S TALENew",
+    "Bal D’Afrique",
+    "Mojave Ghost",
+    "Blanche",
+    "Gypsy Water",
+    "Rose of No Man's Land"
+   ]
+  },
+  "fontFiles": [
+   "0775c9a1d53fe390-s.p.woff2",
+   "3610d2d74101c884-s.p.woff2",
+   "8c73fa61a6fdaf8b-s.p.woff2",
+   "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2"
+  ],
+  "reqs": 114,
+  "kb": 6408,
+  "mobileOk": true
+ },
+ {
+  "id": "big",
+  "url": "https://big.dk",
+  "cat": "Architecture",
+  "ok": true,
+  "status": 200,
+  "dcl": 2241,
+  "finalUrl": "https://big.dk/",
+  "info": {
+   "title": "BIG | Bjarke Ingels Group",
+   "h1": null,
+   "h2": null,
+   "body": {
+    "text": "SUZHOU, CHINA",
+    "font": "everett, \"everett Fallback\"",
+    "size": "15px",
+    "weight": "400",
+    "lh": "21px",
+    "ls": "normal",
+    "color": "rgb(118, 118, 118)"
+   },
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "everett",
+    "everett Fallback"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 796,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": true,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 119950,
+   "navLinks": [
+    "PROJECTS",
+    "NEWS",
+    "ABOUT",
+    "SUSTAINABILITY",
+    "PEOPLE",
+    "CAREERS"
+   ]
+  },
+  "fontFiles": [
+   "everett_regular-s.p.15jfmp2m90cyp.woff2"
+  ],
+  "reqs": 72,
+  "kb": 2457,
+  "mobileOk": true
+ },
+ {
+  "id": "linear",
+  "url": "https://linear.app",
+  "cat": "SaaS",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://linear.app/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://linear.app/"
+ },
+ {
+  "id": "vercel",
+  "url": "https://vercel.com",
+  "cat": "SaaS",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://vercel.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://vercel.com/"
+ },
+ {
+  "id": "stripe",
+  "url": "https://stripe.com",
+  "cat": "SaaS / fintech",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://stripe.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://stripe.com/"
+ },
+ {
+  "id": "framer",
+  "url": "https://www.framer.com",
+  "cat": "SaaS / site builder",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.framer.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.framer.com/"
+ },
+ {
+  "id": "raycast",
+  "url": "https://www.raycast.com",
+  "cat": "SaaS",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.raycast.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.raycast.com/"
+ },
+ {
+  "id": "itsnicethat",
+  "url": "https://www.itsnicethat.com",
+  "cat": "Editorial",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.itsnicethat.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.itsnicethat.com/"
+ },
+ {
+  "id": "kinfolk",
+  "url": "https://www.kinfolk.com",
+  "cat": "Editorial / lifestyle",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.kinfolk.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.kinfolk.com/"
+ },
+ {
+  "id": "porsche",
+  "url": "https://www.porsche.com/international/",
+  "cat": "Automotive",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.porsche.com/international/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.porsche.com/international/"
+ },
+ {
+  "id": "airpods",
+  "url": "https://www.apple.com/airpods-pro/",
+  "cat": "Product storytelling",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.apple.com/airpods-pro/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.apple.com/airpods-pro/"
+ },
+ {
+  "id": "leica",
+  "url": "https://leica-camera.com",
+  "cat": "Product / premium",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://leica-camera.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://leica-camera.com/"
+ },
+ {
+  "id": "frama",
+  "url": "https://framacph.com",
+  "cat": "Premium e-commerce / interiors",
+  "ok": true,
+  "status": 200,
+  "dcl": 3023,
+  "finalUrl": "https://framacph.com/",
+  "info": {
+   "title": "FRAMA Official Site - Timeless Design & Honest Materials",
+   "h1": {
+    "text": "THE GIFT SHOP",
+    "font": "Univers, sans-serif",
+    "size": "47px",
+    "weight": "400",
+    "lh": "52.875px",
+    "ls": "-1.645px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "h2": {
+    "text": "0405 Stem Glass Set of Two",
+    "font": "Univers, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lh": "18px",
+    "ls": "-0.4px",
+    "color": "rgb(0, 0, 0)"
+   },
+   "body": {
+    "text": "We use cookies to personalize your shopping experience, store preferences for when you return, analyze our website, and ",
+    "font": "Univers, sans-serif",
+    "size": "13px",
+    "weight": "400",
+    "lh": "19.5px",
+    "ls": "-0.13px",
+    "color": "rgb(5, 5, 5)"
+   },
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Univers",
+    "accessibly"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 81,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": true,
+    "barba": false,
+    "cursorNone": true,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl",
+    "ogl",
+    "ogl",
+    "swiper"
+   ],
+   "docH": 3864,
+   "navLinks": [
+    "Featured",
+    "Bestsellers",
+    "New Arrivals",
+    "ALL NEW ARRIVALS",
+    "Furniture",
+    "Home Goods",
+    "Self Care",
+    "Gifts",
+    "New in: Bar Soaps",
+    "FRAMA Exclusives"
+   ]
+  },
+  "fontFiles": [
+   "UniversLTPro-55Roman.woff2",
+   "f8cef3fb44145ec4.woff",
+   "inter-latin-400-normal.woff2"
+  ],
+  "reqs": 311,
+  "kb": 33900,
+  "mobileOk": true
+ },
+ {
+  "id": "noma",
+  "url": "https://noma.dk",
+  "cat": "Restaurant",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://noma.dk/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://noma.dk/"
+ },
+ {
+  "id": "aman",
+  "url": "https://www.aman.com",
+  "cat": "Hospitality",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.aman.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.aman.com/"
+ },
+ {
+  "id": "acehotel",
+  "url": "https://acehotel.com",
+  "cat": "Hospitality",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://acehotel.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://acehotel.com/"
+ },
+ {
+  "id": "emp",
+  "url": "https://www.elevenmadisonpark.com",
+  "cat": "Restaurant",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.elevenmadisonpark.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.elevenmadisonpark.com/"
+ },
+ {
+  "id": "nealfun",
+  "url": "https://neal.fun",
+  "cat": "Playful interactive",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://neal.fun/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://neal.fun/"
+ },
+ {
+  "id": "klim",
+  "url": "https://klim.co.nz",
+  "cat": "Type foundry / typography",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://klim.co.nz/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://klim.co.nz/"
+ },
+ {
+  "id": "fontshare",
+  "url": "https://www.fontshare.com",
+  "cat": "Type foundry (Indian Type Foundry)",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.fontshare.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.fontshare.com/"
+ },
+ {
+  "id": "pangram",
+  "url": "https://pangrampangram.com",
+  "cat": "Type foundry / typography",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://pangrampangram.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://pangrampangram.com/"
+ },
+ {
+  "id": "itf",
+  "url": "https://www.indiantypefoundry.com",
+  "cat": "Indian type foundry",
+  "ok": false,
+  "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.indiantypefoundry.com/",
+  "mobileError": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.indiantypefoundry.com/"
+ }
+]

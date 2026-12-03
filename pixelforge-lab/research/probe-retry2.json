@@ -1,0 +1,1904 @@
+[
+ {
+  "id": "rauno",
+  "url": "https://rauno.me",
+  "cat": "Portfolio / minimal",
+  "ok": true,
+  "status": 200,
+  "dcl": 3214,
+  "finalUrl": "https://rauno.me/",
+  "info": {
+   "title": "Rauno Freiberg",
+   "h1": {
+    "text": "Rauno Freiberg is an Estonian interaction designer working with Vercel and Devouring Details",
+    "font": "X, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantar",
+    "size": "32px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(23, 23, 23)"
+   },
+   "h2": null,
+   "body": {
+    "text": "Email",
+    "font": "X, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantar",
+    "size": "85px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(23, 23, 23)"
+   },
+   "bodyBg": "rgb(237, 237, 237)",
+   "htmlBg": "rgb(237, 237, 237)",
+   "fontsLoaded": [
+    "X"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 0,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": true,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 6108,
+   "navLinks": []
+  },
+  "fontFiles": [
+   "dd.woff2"
+  ],
+  "reqs": 32,
+  "kb": 51,
+  "mobileOk": true
+ },
+ {
+  "id": "olivierlarose",
+  "url": "https://olivierlarose.com",
+  "cat": "Portfolio",
+  "ok": true,
+  "status": 200,
+  "dcl": 4054,
+  "finalUrl": "https://www.olivierlarose.com/",
+  "info": {
+   "title": "Olivier Larose",
+   "h1": {
+    "text": "OLIVIER LAROSE INDEPENDENT DESIGN ☀ENGINEER☼ BASED IN MONTREAL FOLIO©2026⚗✨",
+    "font": "\"PP Editorial New\", \"Times New Roman\", serif",
+    "size": "50.4px",
+    "weight": "400",
+    "lh": "50.4px",
+    "ls": "-0.756px",
+    "color": "rgb(17, 17, 17)"
+   },
+   "h2": {
+    "text": "Selected projects",
+    "font": "\"Neue Montreal\", \"Helvetica Neue\", Arial, sans-serif",
+    "size": "22.5px",
+    "weight": "700",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(17, 17, 17)"
+   },
+   "body": {
+    "text": "EDITION 026",
+    "font": "\"PP Supply Mono\", ui-monospace, \"SF Mono\", Menlo, monospace",
+    "size": "14px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.28px",
+    "color": "rgb(125, 125, 125)"
+   },
+   "bodyBg": "rgb(235, 235, 235)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "PP Editorial New",
+    "Great Vibes",
+    "PP Supply Mono",
+    "PP Mondwest",
+    "Neue Montreal"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 0,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 2027,
+   "navLinks": [
+    "BLOG",
+    "CONTACT"
+   ]
+  },
+  "fontFiles": [
+   "editorial-new.woff2",
+   "mondwest.woff2",
+   "great-vibes.woff2",
+   "supply-mono.woff2",
+   "neue-montreal.woff2"
+  ],
+  "reqs": 11,
+  "kb": 33,
+  "mobileOk": true
+ },
+ {
+  "id": "abeto",
+  "url": "https://messenger.abeto.co",
+  "cat": "Experimental WebGL",
+  "ok": true,
+  "status": 200,
+  "dcl": 1221,
+  "finalUrl": "https://messenger.abeto.co/",
+  "info": {
+   "title": "Messenger",
+   "h1": null,
+   "h2": null,
+   "body": {
+    "text": "",
+    "font": "\"Times New Roman\"",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)"
+   },
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgb(255, 255, 255)",
+   "fontsLoaded": [],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 0,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": true,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 900,
+   "navLinks": []
+  },
+  "fontFiles": [],
+  "reqs": 117,
+  "kb": 4983,
+  "mobileError": "page.screenshot: Timeout 60000ms exceeded."
+ },
+ {
+  "id": "igloo",
+  "url": "https://igloo.inc",
+  "cat": "Experimental WebGL",
+  "ok": true,
+  "status": 200,
+  "dcl": 1857,
+  "finalUrl": "https://www.igloo.inc/",
+  "info": {
+   "title": "Igloo Inc.",
+   "h1": null,
+   "h2": null,
+   "body": {
+    "text": "",
+    "font": "\"Times New Roman\"",
+    "size": "16px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)"
+   },
+   "bodyBg": "rgb(160, 165, 177)",
+   "htmlBg": "rgb(160, 165, 177)",
+   "fontsLoaded": [],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 0,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": true,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 900,
+   "navLinks": []
+  },
+  "fontFiles": [],
+  "reqs": 69,
+  "kb": 7579,
+  "mobileError": "page.screenshot: Timeout 60000ms exceeded."
+ },
+ {
+  "id": "linear",
+  "url": "https://linear.app",
+  "cat": "SaaS",
+  "ok": true,
+  "status": 200,
+  "dcl": 2497,
+  "finalUrl": "https://linear.app/",
+  "info": {
+   "title": "Linear – The system for product development",
+   "h1": {
+    "text": "The product development system for teams and agents The product development system for teams and agents",
+    "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI",
+    "size": "64px",
+    "weight": "510",
+    "lh": "64px",
+    "ls": "-1.408px",
+    "color": "rgb(247, 248, 248)"
+   },
+   "h2": {
+    "text": "A new species of product tool. Purpose-built for modern teams with AI workflows at its core, Linear sets a new standard ",
+    "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI",
+    "size": "48px",
+    "weight": "510",
+    "lh": "48px",
+    "ls": "-1.056px",
+    "color": "rgb(138, 143, 152)"
+   },
+   "body": {
+    "text": "Purpose-built for planning and building products. Designed for the AI era.",
+    "font": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI",
+    "size": "15px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "-0.165px",
+    "color": "rgb(138, 143, 152)"
+   },
+   "bodyBg": "rgb(8, 9, 10)",
+   "htmlBg": "rgb(8, 9, 10)",
+   "fontsLoaded": [],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 38,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": true,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 10043,
+   "navLinks": [
+    "Customers",
+    "Pricing",
+    "Now",
+    "Contact",
+    "Docs",
+    "Open app",
+    "Log in",
+    "Sign up"
+   ]
+  },
+  "fontFiles": [
+   "InterVariable.woff2",
+   "Berkeley-Mono-Variable.woff2"
+  ],
+  "reqs": 387,
+  "kb": 761,
+  "mobileOk": true
+ },
+ {
+  "id": "vercel",
+  "url": "https://vercel.com",
+  "cat": "SaaS",
+  "ok": true,
+  "status": 200,
+  "dcl": 586,
+  "finalUrl": "https://vercel.com/",
+  "info": {
+   "title": "Agentic Infrastructure - Vercel",
+   "h1": {
+    "text": "Agentic Infrastructure",
+    "font": "GeistSans, \"GeistSans Fallback\"",
+    "size": "64px",
+    "weight": "400",
+    "lh": "64px",
+    "ls": "-3.84px",
+    "color": "rgb(23, 23, 23)"
+   },
+   "h2": {
+    "text": "Build agents on infrastructure that thinks like them",
+    "font": "GeistSans, \"GeistSans Fallback\"",
+    "size": "56px",
+    "weight": "450",
+    "lh": "56px",
+    "ls": "-3.36px",
+    "color": "rgb(23, 23, 23)"
+   },
+   "body": {
+    "text": "To ship apps and agentsFor coding agentsFor coding agents to ship apps and agents automated by agents.",
+    "font": "\"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, Monaco, \"Liberation Mono\", \"D",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "color": "rgb(77, 77, 77)"
+   },
+   "bodyBg": "rgb(250, 250, 250)",
+   "htmlBg": "rgb(250, 250, 250)",
+   "fontsLoaded": [
+    "Geist Mono",
+    "GeistSans"
+   ],
+   "canvases": 1,
+   "bigCanvases": 1,
+   "videos": 0,
+   "imgs": 23,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": true,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 5333,
+   "navLinks": []
+  },
+  "fontFiles": [
+   "07a39a8a4660cc7c.p.1v5bejj26fx9h.woff2",
+   "GeistPixel_Circle.p.33ptqjycga8_k.woff2",
+   "GeistPixel_Square.p.3i-voztpvqxl2.woff2",
+   "GeistPixel_Line.p.2mkbez_3692ug.woff2",
+   "GeistPixel_Grid.p.2u9udzfirdsy9.woff2",
+   "GeistPixel_Triangle.p.2yt1keahkoo6c.woff2",
+   "Geist_Variable-s.p.2wz-lhd5-5z0-.woff2"
+  ],
+  "reqs": 110,
+  "kb": 305,
+  "mobileOk": true
+ },
+ {
+  "id": "shopifyeditions",
+  "url": "https://www.shopify.com/editions",
+  "cat": "Interactive storytelling / SaaS",
+  "ok": true,
+  "status": 200,
+  "dcl": 690,
+  "finalUrl": "https://www.shopify.com/editions",
+  "info": {
+   "title": "Shopify Editions",
+   "h1": {
+    "text": "Shopify Editions",
+    "font": "Inter-Variable, Helvetica, sans-serif",
+    "size": "11px",
+    "weight": "400",
+    "lh": "13.2px",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)"
+   },
+   "h2": {
+    "text": "Loading...",
+    "font": "Inter-Variable, Helvetica, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "18.2px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)"
+   },
+   "body": {
+    "text": "",
+    "font": "Inter-Variable, Helvetica, sans-serif",
+    "size": "11px",
+    "weight": "400",
+    "lh": "13.2px",
+    "ls": "normal",
+    "color": "oklab(0 0 0 / 0.6)"
+   },
+   "bodyBg": "rgb(205, 205, 205)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Inter-Variable"
+   ],
+   "canvases": 1,
+   "bigCanvases": 1,
+   "videos": 0,
+   "imgs": 0,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": true,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": true,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl"
+   ],
+   "docH": 900,
+   "navLinks": [
+    "Skip to main content",
+    "Shopify Editions",
+    "Shopify.com",
+    "Start for free",
+    "Shopify.com"
+   ]
+  },
+  "fontFiles": [
+   "5949cd393a8375a896fd0a9b74307666.woff2"
+  ],
+  "reqs": 41,
+  "kb": 1693,
+  "mobileError": "page.screenshot: Timeout 60000ms exceeded."
+ },
+ {
+  "id": "stripe",
+  "url": "https://stripe.com",
+  "cat": "SaaS / fintech",
+  "ok": true,
+  "status": 200,
+  "dcl": 3375,
+  "finalUrl": "https://stripe.com/in",
+  "info": {
+   "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+   "h1": {
+    "text": "Financial infrastructure to grow your revenue. Accept payments, offer financial services and implement custom revenue mo",
+    "font": "sohne-var, \"SF Pro Display\", sans-serif",
+    "size": "48px",
+    "weight": "300",
+    "lh": "55.2px",
+    "ls": "-0.96px",
+    "color": "rgb(129, 184, 26)"
+   },
+   "h2": {
+    "text": "Flexible solutions for every business model.",
+    "font": "sohne-var, \"SF Pro Display\", sans-serif",
+    "size": "32px",
+    "weight": "300",
+    "lh": "35.2px",
+    "ls": "-0.64px",
+    "color": "rgb(6, 27, 49)"
+   },
+   "body": {
+    "text": "OpenRouter is now part of Stripe. Access, secure and govern your AI workloads across every major model and provider. Lea",
+    "font": "sohne-var, \"SF Pro Display\", sans-serif",
+    "size": "14px",
+    "weight": "300",
+    "lh": "19.6px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)"
+   },
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "sohne-var",
+    "SourceCodePro"
+   ],
+   "canvases": 2,
+   "bigCanvases": 2,
+   "videos": 0,
+   "imgs": 31,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": true,
+    "framer": false,
+    "webflow": false,
+    "next": true,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 14846,
+   "navLinks": [
+    "Pricing",
+    "Sign in",
+    "See all productsExplore our full product catalogue",
+    "Start now",
+    "Contact sales",
+    "Sign in\nSign in",
+    "Contact sales",
+    "Stripe for enterprises",
+    "Stripe for startups"
+   ]
+  },
+  "fontFiles": [
+   "SourceCodePro-Medium.f5ba3e6a.woff2",
+   "Sohne.cb178166.woff2"
+  ],
+  "reqs": 92,
+  "kb": 1482,
+  "mobileOk": true
+ },
+ {
+  "id": "raycast",
+  "url": "https://www.raycast.com",
+  "cat": "SaaS",
+  "ok": true,
+  "status": 200,
+  "dcl": 996,
+  "finalUrl": "https://www.raycast.com/",
+  "info": {
+   "title": "Raycast - Your shortcut to everything",
+   "h1": {
+    "text": "Your shortcut to everything.",
+    "font": "Inter, \"Inter Fallback\", sans-serif",
+    "size": "64px",
+    "weight": "600",
+    "lh": "64px",
+    "ls": "-1.28px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "h2": {
+    "text": "Take shortcuts, not detours.",
+    "font": "Inter, \"Inter Fallback\", sans-serif",
+    "size": "20px",
+    "weight": "500",
+    "lh": "normal",
+    "ls": "0.2px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "body": {
+    "text": "A collection of powerful productivity tools all within an extendable launcher. Fast, ergonomic and reliable.",
+    "font": "Inter, \"Inter Fallback\", sans-serif",
+    "size": "18px",
+    "weight": "400",
+    "lh": "normal",
+    "ls": "0.2px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "bodyBg": "rgb(7, 8, 10)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Inter",
+    "Inter Fallback",
+    "GeistMono",
+    "jetBrainsMono"
+   ],
+   "canvases": 1,
+   "bigCanvases": 1,
+   "videos": 0,
+   "imgs": 124,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": true,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": true,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 16032,
+   "navLinks": []
+  },
+  "fontFiles": [
+   "07c7676b89ed2778-s.p.45535valc9rzk.woff2",
+   "JetBrainsMono_Variable-s.p.3vxh1q15renkm.woff2",
+   "d902bc2bfdd0a4cb-s.p.2rlzm4mj5kw8e.woff2",
+   "GeistMono_Variable.p.2u63thiw2vdry.woff2",
+   "591c50bbc7585aef-s.p.0bh8ttrlmx6iv.woff2",
+   "ba63f6a0e436df8e-s.0szrwpqb9mkwe.woff2"
+  ],
+  "reqs": 168,
+  "kb": 2506,
+  "mobileOk": true
+ },
+ {
+  "id": "framer",
+  "url": "https://www.framer.com",
+  "cat": "SaaS / site builder",
+  "ok": true,
+  "status": 200,
+  "dcl": 357,
+  "finalUrl": "https://www.framer.com/",
+  "info": {
+   "title": "Framer: Free website builder and AI design agent",
+   "h1": {
+    "text": "Framer is the pro website builder with a world-class design agent",
+    "font": "\"CUSTOMV2;GT Walsheim Medium\", sans-serif",
+    "size": "54px",
+    "weight": "400",
+    "lh": "54px",
+    "ls": "-2.16px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "h2": {
+    "text": "The website builder for shipping standout sites",
+    "font": "\"CUSTOMV2;GT Walsheim Medium\", sans-serif",
+    "size": "44px",
+    "weight": "400",
+    "lh": "48.4px",
+    "ls": "-1.76px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "body": {
+    "text": "Framer",
+    "font": "\"Inter Variable\", \"Inter Variable Placeholder\", sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "14px",
+    "ls": "-0.01px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "bodyBg": "rgb(0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "GT Walsheim Medium",
+    "Input Mono Regular",
+    "Inter",
+    "Inter Variable",
+    "JetBrains Mono",
+    "Inter Medium",
+    "Input Mono Bold"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 1,
+   "imgs": 85,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": true,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl",
+    "ogl",
+    "ogl"
+   ],
+   "docH": 12573,
+   "navLinks": [
+    "Framer",
+    "Platform",
+    "Solutions",
+    "Resources",
+    "Enterprise",
+    "Pricing",
+    "Log in",
+    "Sign up",
+    "Copy logo SVG",
+    "Brand guidelines"
+   ]
+  },
+  "fontFiles": [
+   "7lw0VWkeXrGYJT05oB3DsFy8BaY.woff2",
+   "d3tHnaQIAeqiE5hGcRw4mmgWYU.woff2",
+   "yDtI2UI8XcEg1W2je9XPN3Noo.woff2",
+   "hic7XBe6FXqwZV643HMvMXcJjdw.ttf",
+   "kvPaaOVtxHpd0RYFgmZS8bukwk.ttf",
+   "6kEeNyQwxT59TY7SpLEnehG2fc.woff2",
+   "EO5MKE3BUDOZN44BP4HDPXAJAC2BIMCD.woff2",
+   "fMJs1lJbVR05voQOF2AQ6OSyGOc.woff2",
+   "Inter-Bold.latin-UCM45LQF.woff2",
+   "Inter-Regular.latin-JLQMKCHE.woff2"
+  ],
+  "reqs": 148,
+  "kb": 1136,
+  "mobileError": "page.screenshot: Timeout 60000ms exceeded."
+ },
+ {
+  "id": "itsnicethat",
+  "url": "https://www.itsnicethat.com",
+  "cat": "Editorial",
+  "ok": true,
+  "status": 200,
+  "dcl": 1818,
+  "finalUrl": "https://www.itsnicethat.com/",
+  "info": {
+   "title": "It's Nice That",
+   "h1": null,
+   "h2": {
+    "text": "The Nice Feed Refreshed 12h ago",
+    "font": "Labil, sans-serif",
+    "size": "13px",
+    "weight": "500",
+    "lh": "18.2px",
+    "ls": "normal",
+    "color": "rgb(43, 43, 43)"
+   },
+   "body": {
+    "text": "Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectivene",
+    "font": "Bradford, serif",
+    "size": "17px",
+    "weight": "400",
+    "lh": "25px",
+    "ls": "0.09px",
+    "color": "rgb(20, 20, 20)"
+   },
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Bradford",
+    "LabilVariable",
+    "Labil"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 1,
+   "imgs": 116,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": true,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl",
+    "ogl",
+    "ogl",
+    "ogl"
+   ],
+   "docH": 15141,
+   "navLinks": [
+    "Visual Research Department",
+    "Gift Guide",
+    "Events",
+    "New Talent Showcase",
+    "Advertising",
+    "Animation",
+    "Architecture",
+    "Art",
+    "Creative Industry",
+    "Digital"
+   ]
+  },
+  "fontFiles": [
+   "BradfordLLWeb-Italic.woff",
+   "BradfordLLWeb-Regular.woff",
+   "LabilGrotesk-Variable.woff2",
+   "LabilGrotesk-Regular.woff"
+  ],
+  "reqs": 102,
+  "kb": 1945,
+  "mobileOk": true
+ },
+ {
+  "id": "kinfolk",
+  "url": "https://www.kinfolk.com",
+  "cat": "Editorial / lifestyle",
+  "ok": true,
+  "status": 200,
+  "dcl": 1720,
+  "finalUrl": "https://www.kinfolk.com/",
+  "info": {
+   "title": "Home - Kinfolk",
+   "h1": {
+    "text": "ISSUE 61",
+    "font": "Kinfolk-Serif-Deck, serif",
+    "size": "50px",
+    "weight": "400",
+    "lh": "52px",
+    "ls": "-0.5px",
+    "color": "rgb(0, 0, 0)"
+   },
+   "h2": {
+    "text": "THE PLAY ISSUE",
+    "font": "Kinfolk-Serif-Deck, serif",
+    "size": "50px",
+    "weight": "400",
+    "lh": "52px",
+    "ls": "-0.5px",
+    "color": "rgb(0, 0, 0)"
+   },
+   "body": {
+    "text": "",
+    "font": "Kinfolk-Sans, sans-serif",
+    "size": "25px",
+    "weight": "400",
+    "lh": "29px",
+    "ls": "-0.125px",
+    "color": "rgb(0, 0, 0)"
+   },
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Kinfolk-Sans",
+    "Kinfolk-Serif-Deck",
+    "Kinfolk-Serif-Display",
+    "Kinfolk-Serif-Text"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 2,
+   "imgs": 66,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": true,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": true,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl",
+    "ogl"
+   ],
+   "docH": 15848,
+   "navLinks": [
+    "Shop",
+    "Subscribe",
+    "Current Issue",
+    "Kindling",
+    "Case Study Room",
+    "About",
+    "Facebook",
+    "Instagram"
+   ]
+  },
+  "fontFiles": [
+   "Kinfolk-Sans.woff2",
+   "Kinfolk-SerifDeck.woff2",
+   "Kinfolk-SerifText.woff2",
+   "Kinfolk-SerifDisplay.woff2"
+  ],
+  "reqs": 94,
+  "kb": 1322,
+  "mobileOk": true
+ },
+ {
+  "id": "porsche",
+  "url": "https://www.porsche.com/international/",
+  "cat": "Automotive",
+  "ok": true,
+  "status": 200,
+  "dcl": 1681,
+  "finalUrl": "https://www.porsche.com/international/",
+  "info": {
+   "title": "Porsche | Official Website",
+   "h1": null,
+   "h2": null,
+   "body": {
+    "text": "The next chapter for 718. Discover more Mission S. 911 GT3 90 F. A. Porsche. Macan GTS. 911 GT3 90 F. A. Porsche: Fuel c",
+    "font": "\"Porsche Next\", \"Arial Narrow\", Arial, \"Heiti SC\", SimHei, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)"
+   },
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Porsche Next"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 1,
+   "imgs": 13,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl"
+   ],
+   "docH": 5299,
+   "navLinks": []
+  },
+  "fontFiles": [
+   "porsche-next-latin-semi-bold.b5f6fca.woff2",
+   "porsche-next-latin-regular.b8f1c20.woff2"
+  ],
+  "reqs": 150,
+  "kb": 2581,
+  "mobileOk": true
+ },
+ {
+  "id": "leica",
+  "url": "https://leica-camera.com",
+  "cat": "Product / premium",
+  "ok": true,
+  "status": 200,
+  "dcl": 2561,
+  "finalUrl": "https://leica-camera.com/en-int",
+  "info": {
+   "title": "Leica Camera – Official | International",
+   "h1": {
+    "text": "Leica M11-P & M-A Hammertone",
+    "font": "Outfit, sans-serif",
+    "size": "76px",
+    "weight": "400",
+    "lh": "85.12px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)"
+   },
+   "h2": {
+    "text": "The Art of Leica",
+    "font": "Outfit, sans-serif",
+    "size": "54px",
+    "weight": "400",
+    "lh": "59.4px",
+    "ls": "normal",
+    "color": "rgb(34, 34, 34)"
+   },
+   "body": {
+    "text": "Two accounts. All yours.",
+    "font": "Outfit, sans-serif",
+    "size": "20px",
+    "weight": "400",
+    "lh": "28px",
+    "ls": "normal",
+    "color": "rgb(34, 34, 34)"
+   },
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Outfit"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 479,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": true,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl",
+    "ogl",
+    "ogl",
+    "ogl",
+    "ogl",
+    "ogl",
+    "ogl",
+    "ogl"
+   ],
+   "docH": 14022,
+   "navLinks": [
+    "Products",
+    "All Products",
+    "All Products",
+    "Explore Cameras",
+    "Leica M11-P Hammertone",
+    "Leica M-A Hammertone",
+    "Leica Q3 43 Formula 1® Edition",
+    "M-System",
+    "About the M-System",
+    "M Special Editions"
+   ]
+  },
+  "fontFiles": [
+   "Outfit-Regular.woff2",
+   "Outfit-SemiBold.woff2",
+   "Outfit-Light.woff2"
+  ],
+  "reqs": 52,
+  "kb": 1389,
+  "mobileOk": true
+ },
+ {
+  "id": "airpods",
+  "url": "https://www.apple.com/airpods-pro/",
+  "cat": "Product storytelling",
+  "ok": true,
+  "status": 200,
+  "dcl": 9610,
+  "finalUrl": "https://www.apple.com/airpods-pro/",
+  "info": {
+   "title": "AirPods Pro 3 - Apple",
+   "h1": {
+    "text": "AirPods Pro 3",
+    "font": "\"SF Pro Display\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "size": "28px",
+    "weight": "600",
+    "lh": "32px",
+    "ls": "0.196px",
+    "color": "rgb(29, 29, 31)"
+   },
+   "h2": {
+    "text": "",
+    "font": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.0005px",
+    "ls": "-0.12px",
+    "color": "rgb(110, 110, 115)"
+   },
+   "body": {
+    "text": "Up to 2x more than AirPods Pro 2.1",
+    "font": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "size": "17px",
+    "weight": "600",
+    "lh": "21.0012px",
+    "ls": "-0.374px",
+    "color": "rgb(29, 29, 31)"
+   },
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "SF Pro Display",
+    "SF Pro Text",
+    "SF Pro Icons"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 16,
+   "imgs": 102,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 29006,
+   "navLinks": [
+    "Apple",
+    "Store"
+   ]
+  },
+  "fontFiles": [
+   "sf-pro-text_semibold.woff2",
+   "sf-pro-text_regular.woff2",
+   "sf-pro-display_semibold.woff2",
+   "sf-pro-icons_semibold.woff2",
+   "sf-pro-icons_regular.woff2",
+   "sf-pro-icons_light.woff2",
+   "sf-pro-text_light.woff2"
+  ],
+  "reqs": 49,
+  "kb": 7947,
+  "mobileOk": true
+ },
+ {
+  "id": "noma",
+  "url": "https://noma.dk",
+  "cat": "Restaurant",
+  "ok": true,
+  "status": 200,
+  "dcl": 2376,
+  "finalUrl": "https://noma.dk/",
+  "info": {
+   "title": "noma",
+   "h1": {
+    "text": "",
+    "font": "Reckless-Neue, serif",
+    "size": "72px",
+    "weight": "500",
+    "lh": "0px",
+    "ls": "-1.44px",
+    "color": "rgb(255, 255, 255)"
+   },
+   "h2": {
+    "text": "Sign up for reservation updates & news from noma.",
+    "font": "Reckless-Neue, serif",
+    "size": "18px",
+    "weight": "400",
+    "lh": "21.6px",
+    "ls": "-0.36px",
+    "color": "rgb(41, 56, 43)"
+   },
+   "body": {
+    "text": "This website uses cookies to ensure you get the best experience on our website. Cookies Policy",
+    "font": "Reckless, serif",
+    "size": "18px",
+    "weight": "400",
+    "lh": "27px",
+    "ls": "0.18px",
+    "color": "rgb(41, 56, 43)"
+   },
+   "bodyBg": "rgb(249, 249, 243)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Reckless-Neue",
+    "Reckless",
+    "Roobert"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 1,
+   "imgs": 20,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl",
+    "ogl",
+    "ogl",
+    "ogl",
+    "ogl"
+   ],
+   "docH": 6974,
+   "navLinks": [
+    "EN",
+    "DA",
+    "Reservations",
+    "Shop Flavors",
+    "Noma Kaffe",
+    "Join our R&D Club: Taste Buds 2027",
+    "The Noma Guide to Building Flavour",
+    "People",
+    "News & Events"
+   ]
+  },
+  "fontFiles": [
+   "Reckless-Regular.woff2",
+   "Roobert-Regular.woff2",
+   "RecklessNeue-Regular.woff2",
+   "RecklessNeue-Medium.woff2"
+  ],
+  "reqs": 97,
+  "kb": 234476,
+  "mobileOk": true
+ },
+ {
+  "id": "aman",
+  "url": "https://www.aman.com",
+  "cat": "Hospitality",
+  "ok": true,
+  "status": 200,
+  "dcl": 595,
+  "finalUrl": "https://www.aman.com/",
+  "info": {
+   "title": "Aman Resorts, Hotels & Residences - Explore Luxury Destinations",
+   "h1": null,
+   "h2": {
+    "text": "Finding Balance in Ise-Shima",
+    "font": "\"Lyon Text Web\", \"Lyon Display Web\", \"Times New Roman\", serif",
+    "size": "31.08px",
+    "weight": "400",
+    "lh": "45.066px",
+    "ls": "0.5px",
+    "color": "rgb(49, 49, 49)"
+   },
+   "body": {
+    "text": "Coming soon",
+    "font": "WhitneySSm, \"Lyon Display Web\", \"Times New Roman\", serif",
+    "size": "9.8px",
+    "weight": "400",
+    "lh": "14.21px",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)"
+   },
+   "bodyBg": "rgb(243, 238, 231)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Lyon Display Web",
+    "Lyon Text Web",
+    "WhitneySSm"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 19,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl"
+   ],
+   "docH": 5589,
+   "navLinks": [
+    "Reserve",
+    "Destinations",
+    "Experiences",
+    "Festive",
+    "Exclusive Offers",
+    "Residences",
+    "Contact us",
+    "Aman at Sea"
+   ]
+  },
+  "fontFiles": [
+   "LyonDisplay-Light-Web.woff",
+   "LyonDisplay-Light-Web.woff2",
+   "LyonText-Regular-Web.woff",
+   "LyonText-Regular-Web.woff2",
+   "WhitneySSm_normal_normal_400.woff2",
+   "WhitneySSm_normal_normal_300.woff2"
+  ],
+  "reqs": 96,
+  "kb": 4612,
+  "mobileOk": true
+ },
+ {
+  "id": "emp",
+  "url": "https://www.elevenmadisonpark.com",
+  "cat": "Restaurant",
+  "ok": true,
+  "status": 200,
+  "dcl": 2806,
+  "finalUrl": "https://www.elevenmadisonpark.com/",
+  "info": {
+   "title": "Eleven Madison Park",
+   "h1": {
+    "text": "Join us in The Studio at Clemente Bar.",
+    "font": "\"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "size": "37px",
+    "weight": "700",
+    "lh": "37px",
+    "ls": "normal",
+    "color": "rgb(26, 26, 26)"
+   },
+   "h2": null,
+   "body": {
+    "text": "11 Madison Avenue New York, NY 10010",
+    "font": "\"EB Garamond\"",
+    "size": "16px",
+    "weight": "400",
+    "lh": "25.6px",
+    "ls": "0.4208px",
+    "color": "rgb(0, 0, 0)"
+   },
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Inter Tight",
+    "EB Garamond",
+    "nobel",
+    "plantin",
+    "neue-haas-grotesk-display"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 43,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl"
+   ],
+   "docH": 2390,
+   "navLinks": [
+    "Skip to Content",
+    "RESERVATIONS",
+    "About Us",
+    "Team",
+    "Magic Farms",
+    "EVENTS",
+    "STORIES",
+    "Gift Cards",
+    "Eleven Madison Home"
+   ]
+  },
+  "fontFiles": [
+   "latin.woff2",
+   "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2"
+  ],
+  "reqs": 83,
+  "kb": 3425,
+  "mobileOk": true
+ },
+ {
+  "id": "acehotel",
+  "url": "https://acehotel.com",
+  "cat": "Hospitality",
+  "ok": true,
+  "status": 403,
+  "dcl": 440,
+  "finalUrl": "https://acehotel.com/",
+  "info": {
+   "title": "Just a moment...",
+   "h1": {
+    "text": "acehotel.com",
+    "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neu",
+    "size": "40px",
+    "weight": "600",
+    "lh": "50px",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)"
+   },
+   "h2": {
+    "text": "Performing security verification",
+    "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neu",
+    "size": "24px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)"
+   },
+   "body": {
+    "text": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifie",
+    "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neu",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)"
+   },
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 1,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 900,
+   "navLinks": []
+  },
+  "fontFiles": [],
+  "reqs": 11,
+  "kb": 1,
+  "mobileOk": true
+ },
+ {
+  "id": "nealfun",
+  "url": "https://neal.fun",
+  "cat": "Playful interactive",
+  "ok": true,
+  "status": 403,
+  "dcl": 923,
+  "finalUrl": "https://neal.fun/",
+  "info": {
+   "title": "Just a moment...",
+   "h1": {
+    "text": "neal.fun",
+    "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neu",
+    "size": "40px",
+    "weight": "600",
+    "lh": "50px",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)"
+   },
+   "h2": {
+    "text": "Performing security verification",
+    "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neu",
+    "size": "24px",
+    "weight": "600",
+    "lh": "30px",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)"
+   },
+   "body": {
+    "text": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifie",
+    "font": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neu",
+    "size": "16px",
+    "weight": "400",
+    "lh": "24px",
+    "ls": "normal",
+    "color": "rgb(49, 49, 49)"
+   },
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 1,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 900,
+   "navLinks": []
+  },
+  "fontFiles": [],
+  "reqs": 13,
+  "kb": 1,
+  "mobileOk": true
+ },
+ {
+  "id": "klim",
+  "url": "https://klim.co.nz",
+  "cat": "Type foundry / typography",
+  "ok": true,
+  "status": 200,
+  "dcl": 1069,
+  "finalUrl": "https://klim.co.nz/",
+  "info": {
+   "title": "Klim Type Foundry",
+   "h1": null,
+   "h2": null,
+   "body": {
+    "text": "",
+    "font": "SOEHNE, -apple-system, system-ui, blinkmacsystemfont, Helvetica, Arial, sans-ser",
+    "size": "16px",
+    "weight": "400",
+    "lh": "19px",
+    "ls": "normal",
+    "color": "rgb(85, 85, 85)"
+   },
+   "bodyBg": "rgba(0, 0, 0, 0)",
+   "htmlBg": "rgb(0, 0, 0)",
+   "fontsLoaded": [
+    "SOEHNE",
+    "SOEHNE_IKON"
+   ],
+   "canvases": 1,
+   "bigCanvases": 1,
+   "videos": 1,
+   "imgs": 16,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl",
+    "ogl"
+   ],
+   "docH": 10353,
+   "navLinks": [
+    "Klim\n Type Foundry",
+    "Fonts"
+   ]
+  },
+  "fontFiles": [
+   "SohneVF-Roman-d2720e99207f6a728f1de392c2a4ec0a.woff2",
+   "SohneVF-Kursiv-02ca8c6b9f55cac53fb5c719675414b6.woff2",
+   "SohneIkon-Buch-f93be9e5b3aae7d203552260cbb860b7.woff2"
+  ],
+  "reqs": 45,
+  "kb": 11880,
+  "mobileOk": true
+ },
+ {
+  "id": "fontshare",
+  "url": "https://www.fontshare.com",
+  "cat": "Type foundry (Indian Type Foundry)",
+  "ok": true,
+  "status": 200,
+  "dcl": 1440,
+  "finalUrl": "https://www.fontshare.com/",
+  "info": {
+   "title": "Fontshare: Quality Fonts. Free.",
+   "h1": null,
+   "h2": null,
+   "body": {
+    "text": "Fonts 100 Pairs 59 Licenses No styles selected Categories Sans Serif Slab Display Handwritten Script Properties No. of S",
+    "font": "Passenger-Sans, sans-serif",
+    "size": "10px",
+    "weight": "400",
+    "lh": "11.5px",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)"
+   },
+   "bodyBg": "rgb(255, 255, 227)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Passenger-Sans",
+    "_Satoshi_Variable",
+    "_General_Sans_Variable",
+    "_Switzer_Variable"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 0,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [],
+   "docH": 900,
+   "navLinks": [
+    "Fonts\n100",
+    "Pairs\n59",
+    "Licenses"
+   ]
+  },
+  "fontFiles": [
+   "PassengerSans-Variable.e7fbe7bf.woff2",
+   "X6XYTKIVDUW7GZTZPZNN4EUM5KH54KHF.woff2",
+   "JA3IZUEMJ2J6WWT2OQVJOAWDXO3YL4YG.woff2",
+   "4MCJYGQDIOOXHWSIIB2OYNDBEALJSOGN.woff2"
+  ],
+  "reqs": 22,
+  "kb": 410,
+  "mobileOk": true
+ },
+ {
+  "id": "pangram",
+  "url": "https://pangrampangram.com",
+  "cat": "Type foundry / typography",
+  "ok": true,
+  "status": 200,
+  "dcl": 2565,
+  "finalUrl": "https://pangrampangram.com/",
+  "info": {
+   "title": "Pangram Pangram — Free to try, High-Quality Fonts for Designers – Pangram Pangram Foundry",
+   "h1": {
+    "text": "Pangram Pangram Foundry",
+    "font": "\"Neue Montreal\", sans-serif",
+    "size": "14px",
+    "weight": "600",
+    "lh": "18.2px",
+    "ls": "normal",
+    "color": "rgb(0, 0, 0)"
+   },
+   "h2": {
+    "text": "Altera",
+    "font": "\"Neue Montreal\", sans-serif",
+    "size": "169.199px",
+    "weight": "600",
+    "lh": "169.199px",
+    "ls": "normal",
+    "color": "rgb(250, 250, 250)"
+   },
+   "body": {
+    "text": "Pangram Pangram",
+    "font": "\"Neue Montreal\", sans-serif",
+    "size": "22.4256px",
+    "weight": "530",
+    "lh": "29.1533px",
+    "ls": "normal",
+    "color": "rgb(250, 250, 250)"
+   },
+   "bodyBg": "rgb(250, 250, 250)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Neue Montreal",
+    "altera-carve-semibold",
+    "neue-gstaad-normal-bold"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 38,
+   "signals": {
+    "gsap": false,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": true,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": true,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl",
+    "ogl"
+   ],
+   "docH": 8712,
+   "navLinks": [
+    "Pangram Pangram Foundry",
+    "All fonts",
+    "Font starter pack",
+    "Font in use",
+    "Academy",
+    "Support",
+    "Pangram Pangram FoundryPangram Pangram"
+   ]
+  },
+  "fontFiles": [
+   "PPNeueMontreal-Variable.woff2",
+   "PPAlteraCarve-VF.woff2",
+   "PPNeueGstaad-NormalVariable.woff2"
+  ],
+  "reqs": 133,
+  "kb": 4977,
+  "mobileOk": true
+ },
+ {
+  "id": "itf",
+  "url": "https://www.indiantypefoundry.com",
+  "cat": "Indian type foundry",
+  "ok": true,
+  "status": 200,
+  "dcl": 2454,
+  "finalUrl": "https://www.indiantypefoundry.com/",
+  "info": {
+   "title": "Indian Type Foundry",
+   "h1": {
+    "text": "ITF is a digital type foundry, designing and distributing fine-quality fonts for Indian and Latin scripts.",
+    "font": "Begum-Regular, Times, serif",
+    "size": "60px",
+    "weight": "400",
+    "lh": "66px",
+    "ls": "normal",
+    "color": "rgb(23, 23, 23)"
+   },
+   "h2": null,
+   "body": {
+    "text": "ITF is a digital type foundry, designing and distributing fine-quality fonts for Indian and Latin scripts.",
+    "font": "Begum-Regular, Times, serif",
+    "size": "60px",
+    "weight": "400",
+    "lh": "66px",
+    "ls": "normal",
+    "color": "rgb(23, 23, 23)"
+   },
+   "bodyBg": "rgb(255, 255, 255)",
+   "htmlBg": "rgba(0, 0, 0, 0)",
+   "fontsLoaded": [
+    "Begum-Regular",
+    "Begum-Bold",
+    "Caravel-Light",
+    "Caravel-Medium",
+    "Caravel-Regular",
+    "Bitscript Regular",
+    "Brushware Regular",
+    "Nusrat Regular",
+    "Kohinoor Zerone One",
+    "Duplet Rounded Semibold",
+    "Duplet Open Semibold",
+    "Duplet Semibold"
+   ],
+   "canvases": 0,
+   "bigCanvases": 0,
+   "videos": 0,
+   "imgs": 21,
+   "signals": {
+    "gsap": true,
+    "scrollTrigger": false,
+    "lenis": false,
+    "locomotive": false,
+    "three": false,
+    "framer": false,
+    "webflow": false,
+    "next": false,
+    "nuxt": false,
+    "shopify": false,
+    "barba": false,
+    "cursorNone": false,
+    "swiper": false,
+    "splitText": false
+   },
+   "scriptsHint": [
+    "ogl",
+    "ogl",
+    "ogl"
+   ],
+   "docH": 8816,
+   "navLinks": [
+    "News",
+    "Fonts",
+    "News\n    \n      News",
+    "Fonts\n    \n      Fonts",
+    "Login/Register\n    \n      Login/Register",
+    "About\n                    \n                      About",
+    "Custom Fonts\n                    \n                      Custom Fonts",
+    "Designers\n                    \n                      Designers",
+    "Licensing\n                    \n                      Licensing",
+    "Help\n                    \n                      Help"
+   ]
+  },
+  "fontFiles": [
+   "2F4913_2F_0.woff2",
+   "2F4913_2D_0.woff2",
+   "Brushware-Regular-06eaa4eb3c823815bc328e18272475e0.woff2",
+   "2F4913_21_0.woff2",
+   "KohinoorMalayalam-Semibold-7ec9f36c23597da2e083fb9e2908f71e.woff2",
+   "KohinoorKannada-Semibold-176f93b91d0d09f6d42becfe43bdf862.woff2",
+   "KohinoorZerone-One-42301e0a14f0e4e375f03314fe22751f.woff2",
+   "Bitscript-Regular-e37ff779e063140c9d06acac41beba0f.woff2",
+   "Snooze-Bold-4b15387503b566970db19a57457e22d2.woff2",
+   "AkhandGurmukhi-Extrabold-03e9b50438df3d4ed933055690cee392.woff2",
+   "DupletOpen-Semibold-54b85cba18466b47208d05039af40c8d.woff2",
+   "Duplet-Semibold-4b3b4ee6bfd7cbd5494169b2b1452807.woff2"
+  ],
+  "reqs": 76,
+  "kb": 3005,
+  "mobileOk": true
+ }
+]
