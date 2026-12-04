@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ease } from '../lib/motion';
+import { ease, focusContactForm } from '../lib/motion';
 
 export const LINKS = [
   ['Services', '#services'],
@@ -23,6 +23,7 @@ export function Mark({ className = '' }: { className?: string }) {
 export default function Nav() {
   const [hidden, setHidden] = useState(false);
   const [solid, setSolid] = useState(false);
+  const [dark, setDark] = useState(true); // over a dark section (hero, "Why", footer)
   const [open, setOpen] = useState(false);
   const lastY = useRef(0);
   const menuBtn = useRef<HTMLButtonElement>(null);
@@ -31,9 +32,12 @@ export default function Nav() {
     const onScroll = () => {
       const y = window.scrollY;
       setSolid(y > 24);
+      // dark when the section under the middle of the bar is marked data-nav-dark
+      setDark([...document.querySelectorAll<HTMLElement>('[data-nav-dark]')].some((el) => { const r = el.getBoundingClientRect(); return r.top <= 34 && r.bottom > 34; }));
       setHidden(y > 400 && y > lastY.current + 4 ? true : y < lastY.current - 4 ? false : (h) => h);
       lastY.current = y;
     };
+    onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
@@ -51,20 +55,19 @@ export default function Nav() {
     <>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[80] focus:bg-ink focus:px-4 focus:py-2 focus:text-paper">Skip to content</a>
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-[transform,background-color,box-shadow] duration-500 ${hidden && !open ? '-translate-y-full' : ''} ${solid && !open ? 'bg-paper/90 shadow-[0_1px_0_rgba(19,18,17,0.08)] backdrop-blur-md' : ''}`}
+        className={`fixed inset-x-0 top-0 z-50 transition-[transform,background-color,box-shadow] duration-500 ${hidden && !open ? '-translate-y-full' : ''} ${solid && !open ? (dark ? 'bg-[#0E0D0C]/80 shadow-[0_1px_0_rgba(241,239,234,0.08)] backdrop-blur-md' : 'bg-paper/90 shadow-[0_1px_0_rgba(19,18,17,0.08)] backdrop-blur-md') : ''} ${dark && !open ? 'text-paper' : 'text-ink'}`}
       >
         <div className="wrap flex h-[68px] items-center justify-between gap-6">
-          <a href="#top" className="flex items-center gap-2.5 text-ink" aria-label="PixelForge, back to top">
+          <a href="#top" className="flex items-center gap-2.5" aria-label="PixelForge, back to top">
             <Mark className="h-[18px] w-[18px]" />
             <span className="text-[17px] font-semibold tracking-[-0.02em]" style={{ fontVariationSettings: "'wdth' 112" }}>PixelForge</span>
           </a>
-          <span className="mono hidden rounded-full bg-ink/5 px-2.5 py-1 !text-[10px] text-graphite xl:inline">Prototype for review</span>
           <nav aria-label="Primary" className="hidden md:block">
             <ul className="flex items-center gap-8">
               {LINKS.map(([l, h], i) => (
                 <li key={h}>
-                  <a href={h} className="group flex items-baseline gap-1.5 text-[14px]">
-                    <span className="font-mono text-[10px] text-graphite">0{i + 1}</span>
+                  <a href={h} className="group flex min-h-[44px] items-center gap-1.5 text-[14px]">
+                    <span className="font-mono text-[11px] opacity-60">0{i + 1}</span>
                     <span className="u-link">{l}</span>
                   </a>
                 </li>
@@ -72,14 +75,14 @@ export default function Nav() {
             </ul>
           </nav>
           <div className="flex items-center gap-3">
-            <a href="#contact" className="btn btn-ink hidden !h-10 !px-5 !text-[14px] sm:inline-flex">
+            <a href="#contact" onClick={focusContactForm} className={`btn hidden !h-10 !px-5 !text-[14px] sm:inline-flex ${dark && !open ? 'bg-paper text-ink hover:bg-ember' : 'btn-ink'}`}>
               Start a project
             </a>
             <button
               ref={menuBtn}
               type="button"
               className="flex h-10 items-center gap-2 rounded-full px-4 text-[14px] md:hidden"
-              style={{ boxShadow: 'inset 0 0 0 1px rgba(19,18,17,.25)' }}
+              style={{ boxShadow: dark && !open ? 'inset 0 0 0 1px rgba(241,239,234,.3)' : 'inset 0 0 0 1px rgba(19,18,17,.25)' }}
               aria-expanded={open}
               aria-controls="menu"
               onClick={() => setOpen((o) => !o)}

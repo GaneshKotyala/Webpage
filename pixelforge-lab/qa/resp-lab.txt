@@ -1,0 +1,7 @@
+360   /                                              ovx 0    small 11  tiny 35   outside 0
+390   /                                              ovx 0    small 11  tiny 35   outside 0
+430   /                                              ovx 0    small 11  tiny 35   outside 0
+768   /                                              ovx 0    small 15  tiny 46   outside 0
+1024  /                                              ovx 0    small 17  tiny 26   outside 0
+1280  /                                              ovx 0    small 17  tiny 26   outside 0
+1440  /                                              ovx 0    small 17  tiny 26   outside 0

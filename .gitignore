@@ -11,3 +11,6 @@ dist/
 # raw image sources (re-creatable with the scripts)
 assets-src/
 pixelforge-lab/research/unsplash/
+# QA scratch output (frames, logs)
+pixelforge-lab/qa/tmp/
+pixelforge-lab/prototype/dist-netlify/

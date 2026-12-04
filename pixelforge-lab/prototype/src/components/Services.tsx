@@ -7,7 +7,7 @@ import { ease, requestService } from '../lib/motion';
 import { SectionLabel } from './Studio';
 
 export default function Services() {
-  const [open, setOpen] = useState<string | null>('business');
+  const [open, setOpen] = useState<string | null>(() => (window.matchMedia('(min-width: 1024px)').matches ? 'business' : null));
   const [hover, setHover] = useState<string | null>(null);
   const list = useRef<HTMLUListElement>(null);
   const y = useMotionValue(0);
@@ -25,12 +25,10 @@ export default function Services() {
 
   return (
     <section id="services" aria-labelledby="services-title" className="wrap pb-[clamp(96px,12vw,180px)]">
-      <div className="grid gap-y-6 lg:grid-cols-12">
-        <div className="lg:col-span-3"><SectionLabel no="02">Services</SectionLabel></div>
-        <h2 id="services-title" className="display text-[clamp(40px,6vw,96px)] lg:col-span-9" style={{ fontVariationSettings: "'wdth' 112" }}>
-          Five things we build, <span className="serif-i font-[340]">properly.</span>
-        </h2>
-      </div>
+      <SectionLabel no="02">Services</SectionLabel>
+      <h2 id="services-title" className="display mt-6 max-w-[14ch] text-[clamp(44px,7vw,112px)]" style={{ fontVariationSettings: "'wdth' 112" }}>
+        Five things we build, <span className="serif-i font-[340]">properly.</span>
+      </h2>
 
       <ul ref={list} className="relative mt-[clamp(40px,6vw,88px)] border-t border-ink" onPointerMove={onMove} onPointerLeave={() => setHover(null)}>
         {/* cursor-follow preview (desktop pointer only) */}
@@ -71,7 +69,7 @@ export default function Services() {
                   <span className="font-mono text-[12px] text-graphite">{s.no}</span>
                   <span
                     className={`block text-[clamp(30px,4.6vw,76px)] font-[720] leading-[0.95] tracking-[-0.04em] transition-[font-variation-settings,color] duration-700 ${isOpen ? 'text-ink' : 'text-ink/85 group-hover:text-ink'}`}
-                    style={{ fontVariationSettings: `'wdth' ${isOpen ? 125 : 82}`, transitionTimingFunction: 'var(--ease)' }}
+                    style={{ fontVariationSettings: isOpen ? "'wdth' var(--svc-open)" : "'wdth' 82", transitionTimingFunction: 'var(--ease)' }}
                   >
                     {s.title}
                   </span>
@@ -107,7 +105,7 @@ export default function Services() {
                         <div>
                           <p className="mono text-graphite">Suits</p>
                           <p className="mt-3 text-[15px]">{s.for}</p>
-                          <button type="button" onClick={() => requestService(s.id)} className="group mt-6 inline-flex items-center gap-2 text-[15px] font-medium">
+                          <button type="button" onClick={() => requestService(s.id)} className="group mt-6 inline-flex min-h-[44px] items-center gap-2 text-[15px] font-medium">
                             <span className="u-link">Discuss {s.short === 'Redesign' ? 'a redesign' : `${s.short === 'E-commerce' ? 'an' : 'a'} ${s.short.toLowerCase()} site`}</span>
                             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                           </button>

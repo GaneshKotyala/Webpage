@@ -53,11 +53,12 @@ Site numbers below refer to the reference table in `RESEARCH.md`.
   - Later: commissioned process photography (hands, phones, screens) in the same warm daylight.
 - **Hero:**
   - A three-line headline: "Websites / that work / *for a living.*"
-  - Beneath it, a wide "stage" where a real concept site appears as pixels. The visitor's pointer refines it into the finished page with a molten edge. Three concepts can be switched; each switch re-forges the grid.
+  - Beside it, on a dark stage, a real concept site shown sharp in browser and phone frames. Each concept is forged in from pixels in about a second, with a molten front, then stays fully clear. Five concepts cycle; the stage tilts slightly toward the pointer.
+  - (Revision 1: the first version kept the page pixelated until the pointer refined it; feedback was that visitors should be impressed, not decoding the image.)
 - **Motion:**
   - Width-axis type.
   - A scroll-linked reading reveal (studio).
-  - A pinned horizontal work sequence on desktop.
+  - A pinned horizontal work sequence on desktop (swipe carousel on phones).
   - A guided four-step product flow (ATELIER 09).
   - Quiet accordions.
   - One easing curve throughout; nothing loops when idle.
@@ -162,7 +163,7 @@ Site numbers below refer to the reference table in `RESEARCH.md`.
 **Motion principles**
 1. One signature per section; everything else is quiet.
 2. A single easing curve, `cubic-bezier(0.2, 0.7, 0.1, 1)`, for 0.35 to 1.1 s.
-3. Motion explains: it shows refinement (canvas), sequence (process, ATELIER flow) or focus (width change on the active item).
+3. Motion explains: it shows making (the hero forge), sequence (process, ATELIER flow) or focus (width change on the active item).
 4. Nothing loops while idle; nothing hides the headline; no preloader.
 5. `prefers-reduced-motion`:
    - Canvas static on the finished page.
@@ -175,4 +176,4 @@ Site numbers below refer to the reference table in `RESEARCH.md`.
 - Browser and phone frames are neutral and thin.
 - Future photography: warm daylight, hands and devices in real Indian workplaces, no posed handshakes, no recognisable faces without releases.
 
-**Components** (prototype): Nav, Hero + ForgeCanvas, Studio, Services index, Work sequence + full-page viewer, ATELIER flow, Process, Principles, FAQ, Enquiry, Footer wordmark.
+**Components** (prototype): Nav, Hero + ForgeShot stage, Studio, Services index, Work sequence + full-page viewer, ATELIER flow, Process, Principles, FAQ, Enquiry, Footer wordmark, mobile sticky bar.

@@ -20,4 +20,13 @@ export function requestService(id: string) {
   window.dispatchEvent(new CustomEvent('pf:service', { detail: id }));
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.getElementById('contact')?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  focusContactForm();
+}
+
+/** For links to #contact: once the page has scrolled there, put the cursor in the first field of the form. */
+export function focusContactForm() {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.setTimeout(() => {
+    document.querySelector<HTMLElement>('#contact form input:not([type=hidden]), #contact form textarea')?.focus({ preventScroll: true });
+  }, reduce ? 60 : 750);
 }

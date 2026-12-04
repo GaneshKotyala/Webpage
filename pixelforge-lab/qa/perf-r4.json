@@ -1,0 +1,306 @@
+[
+ {
+  "profile": "desktop",
+  "route": "/",
+  "kb": {
+   "js": 365,
+   "css": 76,
+   "font": 190,
+   "img": 203,
+   "other": 1
+  },
+  "imgKbOnScroll": 190,
+  "cls": 0.0086,
+  "lcp": 2090,
+  "long": 802,
+  "imgs": 14,
+  "lazy": 11,
+  "loaded": 7,
+  "clsAfterScroll": 0.0086
+ },
+ {
+  "profile": "desktop",
+  "route": "/concepts/atelier-09",
+  "kb": {
+   "js": 422,
+   "css": 83,
+   "font": 212,
+   "img": 478,
+   "other": 1
+  },
+  "imgKbOnScroll": 262,
+  "cls": 0.0002,
+  "lcp": 406,
+  "long": 215,
+  "imgs": 17,
+  "lazy": 16,
+  "loaded": 12,
+  "clsAfterScroll": 0.0002
+ },
+ {
+  "profile": "desktop",
+  "route": "/concepts/atelier-09/product/camel-wrap-coat",
+  "kb": {
+   "js": 422,
+   "css": 83,
+   "font": 159,
+   "img": 296,
+   "other": 1
+  },
+  "imgKbOnScroll": 0,
+  "cls": 0.0094,
+  "lcp": 257,
+  "long": 77,
+  "imgs": 6,
+  "lazy": 4,
+  "loaded": 6,
+  "clsAfterScroll": 0.0094
+ },
+ {
+  "profile": "desktop",
+  "route": "/concepts/solene-table",
+  "kb": {
+   "js": 829,
+   "css": 78,
+   "font": 269,
+   "img": 682,
+   "other": 159
+  },
+  "imgKbOnScroll": 0,
+  "cls": 0.0186,
+  "lcp": 314,
+  "long": 221,
+  "imgs": 9,
+  "lazy": 8,
+  "loaded": 9,
+  "clsAfterScroll": 0.0186
+ },
+ {
+  "profile": "desktop",
+  "route": "/concepts/verdure",
+  "kb": {
+   "js": 393,
+   "css": 84,
+   "font": 184,
+   "img": 248,
+   "other": 1
+  },
+  "imgKbOnScroll": 0,
+  "cls": 0.0048,
+  "lcp": 305,
+  "long": 87,
+  "imgs": 6,
+  "lazy": 5,
+  "loaded": 6,
+  "clsAfterScroll": 0.0048
+ },
+ {
+  "profile": "desktop",
+  "route": "/concepts/kronos",
+  "kb": {
+   "js": 400,
+   "css": 77,
+   "font": 149,
+   "img": 182,
+   "other": 1
+  },
+  "imgKbOnScroll": 0,
+  "cls": 0.0025,
+  "lcp": 1982,
+  "long": 127,
+  "imgs": 4,
+  "lazy": 3,
+  "loaded": 4,
+  "clsAfterScroll": 0.0025
+ },
+ {
+  "profile": "desktop",
+  "route": "/concepts/kronos/monolith",
+  "kb": {
+   "js": 400,
+   "css": 77,
+   "font": 149,
+   "img": 12,
+   "other": 1
+  },
+  "imgKbOnScroll": 0,
+  "cls": 0.0013,
+  "lcp": 334,
+  "long": 119,
+  "imgs": 2,
+  "lazy": 2,
+  "loaded": 2,
+  "clsAfterScroll": 0.0013
+ },
+ {
+  "profile": "desktop",
+  "route": "/concepts/plinth",
+  "kb": {
+   "js": 390,
+   "css": 76,
+   "font": 88,
+   "img": 91,
+   "other": 1
+  },
+  "imgKbOnScroll": 0,
+  "cls": 0,
+  "lcp": 255,
+  "long": 79,
+  "imgs": 8,
+  "lazy": 7,
+  "loaded": 2,
+  "clsAfterScroll": 0
+ },
+ {
+  "profile": "mobile",
+  "route": "/",
+  "kb": {
+   "js": 365,
+   "css": 76,
+   "font": 190,
+   "img": 360,
+   "other": 1
+  },
+  "imgKbOnScroll": 31,
+  "cls": 0.0124,
+  "lcp": 1743,
+  "long": 394,
+  "imgs": 12,
+  "lazy": 10,
+  "loaded": 11,
+  "clsAfterScroll": 0.0124
+ },
+ {
+  "profile": "mobile",
+  "route": "/concepts/atelier-09",
+  "kb": {
+   "js": 422,
+   "css": 83,
+   "font": 212,
+   "img": 265,
+   "other": 1
+  },
+  "imgKbOnScroll": 87,
+  "cls": 0,
+  "lcp": 274,
+  "long": 101,
+  "imgs": 17,
+  "lazy": 16,
+  "loaded": 14,
+  "clsAfterScroll": 0
+ },
+ {
+  "profile": "mobile",
+  "route": "/concepts/atelier-09/product/camel-wrap-coat",
+  "kb": {
+   "js": 422,
+   "css": 83,
+   "font": 159,
+   "img": 105,
+   "other": 1
+  },
+  "imgKbOnScroll": 0,
+  "cls": 0,
+  "lcp": 234,
+  "long": 72,
+  "imgs": 6,
+  "lazy": 4,
+  "loaded": 6,
+  "clsAfterScroll": 0
+ },
+ {
+  "profile": "mobile",
+  "route": "/concepts/solene-table",
+  "kb": {
+   "js": 394,
+   "css": 78,
+   "font": 269,
+   "img": 309,
+   "other": 1
+  },
+  "imgKbOnScroll": 0,
+  "cls": 0,
+  "lcp": 382,
+  "long": 232,
+  "imgs": 9,
+  "lazy": 8,
+  "loaded": 9,
+  "clsAfterScroll": 0
+ },
+ {
+  "profile": "mobile",
+  "route": "/concepts/verdure",
+  "kb": {
+   "js": 393,
+   "css": 84,
+   "font": 184,
+   "img": 155,
+   "other": 1
+  },
+  "imgKbOnScroll": 0,
+  "cls": 0,
+  "lcp": 388,
+  "long": 121,
+  "imgs": 6,
+  "lazy": 5,
+  "loaded": 5,
+  "clsAfterScroll": 0
+ },
+ {
+  "profile": "mobile",
+  "route": "/concepts/kronos",
+  "kb": {
+   "js": 400,
+   "css": 77,
+   "font": 149,
+   "img": 64,
+   "other": 1
+  },
+  "imgKbOnScroll": 0,
+  "cls": 0,
+  "lcp": 1918,
+  "long": 123,
+  "imgs": 4,
+  "lazy": 3,
+  "loaded": 4,
+  "clsAfterScroll": 0
+ },
+ {
+  "profile": "mobile",
+  "route": "/concepts/kronos/monolith",
+  "kb": {
+   "js": 400,
+   "css": 77,
+   "font": 149,
+   "img": 12,
+   "other": 1
+  },
+  "imgKbOnScroll": 0,
+  "cls": 0,
+  "lcp": 260,
+  "long": 95,
+  "imgs": 2,
+  "lazy": 2,
+  "loaded": 2,
+  "clsAfterScroll": 0
+ },
+ {
+  "profile": "mobile",
+  "route": "/concepts/plinth",
+  "kb": {
+   "js": 390,
+   "css": 76,
+   "font": 88,
+   "img": 88,
+   "other": 1
+  },
+  "imgKbOnScroll": 0,
+  "cls": 0,
+  "lcp": 280,
+  "long": 110,
+  "imgs": 8,
+  "lazy": 7,
+  "loaded": 8,
+  "clsAfterScroll": 0
+ }
+]

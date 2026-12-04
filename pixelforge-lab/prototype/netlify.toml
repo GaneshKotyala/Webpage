@@ -1,0 +1,11 @@
+# Netlify build settings. The SPA fallback is in public/_redirects and the headers in public/_headers.
+# Set SITE_URL (and INDEX=true when the site should appear in search) under Site configuration > Environment variables.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+  # Turns on the enquiry form's Netlify Forms submission (see src/data/content.ts and public/__forms.html).
+  # Also enable form detection once: Netlify > Project configuration > Forms.
+  VITE_FORMS = "netlify"

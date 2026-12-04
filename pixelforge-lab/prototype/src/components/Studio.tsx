@@ -12,7 +12,7 @@ const TEXT: [string, boolean?][] = [
 
 function Word({ w, i, n, p, italic }: { w: string; i: number; n: number; p: MotionValue<number>; italic?: boolean }) {
   const start = i / n, end = start + 1 / n;
-  const o = useTransform(p, [start, end], [0.16, 1]);
+  const o = useTransform(p, [start, end], [0.55, 1]);
   return (
     <motion.span style={{ opacity: o }} className={italic ? 'serif-i' : undefined}>
       {w}{' '}

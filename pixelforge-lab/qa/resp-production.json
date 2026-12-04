@@ -1,0 +1,1358 @@
+[
+ {
+  "w": 360,
+  "route": "/concepts/atelier-09",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "DISCOVER THE HOUSE 163x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "Campaign piece 10px",
+   "New 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 360,
+  "route": "/concepts/atelier-09/all",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px",
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 360,
+  "route": "/concepts/atelier-09/product/camel-wrap-coat",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "WOMEN 73x17",
+   "Size guide 74x18",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 2,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 360,
+  "route": "/concepts/solene-table",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Menu 33x20",
+   "See the full menu 112x18",
+   "Open directions in Google Maps 208x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 360,
+  "route": "/concepts/verdure",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 360,
+  "route": "/concepts/verdure/book",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Back to Verdure 117x20",
+   "Back 31x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 360,
+  "route": "/concepts/kronos",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 360,
+  "route": "/concepts/kronos/kr-1",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "RANGE 65x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 3,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 360,
+  "route": "/concepts/plinth",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Plinth Architects 164x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "View project 97x20",
+   "All 15x20",
+   "Residential 65x20",
+   "Cultural 45x20",
+   "Interiors 47x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 360,
+  "route": "/concepts/plinth/project/stair-house",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Plinth Architects 164x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "Index 56x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 390,
+  "route": "/concepts/atelier-09",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "DISCOVER THE HOUSE 163x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "Campaign piece 10px",
+   "New 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 390,
+  "route": "/concepts/atelier-09/all",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px",
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 390,
+  "route": "/concepts/atelier-09/product/camel-wrap-coat",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "WOMEN 73x17",
+   "Size guide 74x18",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 2,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 390,
+  "route": "/concepts/solene-table",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Menu 33x20",
+   "See the full menu 112x18",
+   "Open directions in Google Maps 208x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 390,
+  "route": "/concepts/verdure",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 390,
+  "route": "/concepts/verdure/book",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Back to Verdure 117x20",
+   "Back 31x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 390,
+  "route": "/concepts/kronos",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 390,
+  "route": "/concepts/kronos/kr-1",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "RANGE 65x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 3,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 390,
+  "route": "/concepts/plinth",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Plinth Architects 179x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "View project 97x20",
+   "All 15x20",
+   "Residential 65x20",
+   "Cultural 45x20",
+   "Interiors 47x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 390,
+  "route": "/concepts/plinth/project/stair-house",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Plinth Architects 179x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "Index 56x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 430,
+  "route": "/concepts/atelier-09",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "DISCOVER THE HOUSE 163x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "Campaign piece 10px",
+   "New 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 430,
+  "route": "/concepts/atelier-09/all",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px",
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 430,
+  "route": "/concepts/atelier-09/product/camel-wrap-coat",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "WOMEN 73x17",
+   "Size guide 74x18",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 2,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 430,
+  "route": "/concepts/solene-table",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Menu 33x20",
+   "See the full menu 112x18",
+   "Open directions in Google Maps 208x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 430,
+  "route": "/concepts/verdure",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 430,
+  "route": "/concepts/verdure/book",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Back to Verdure 117x20",
+   "Back 31x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 430,
+  "route": "/concepts/kronos",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 430,
+  "route": "/concepts/kronos/kr-1",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "RANGE 65x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 3,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 430,
+  "route": "/concepts/plinth",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Plinth Architects 199x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "View project 97x20",
+   "All 15x20",
+   "Residential 65x20",
+   "Cultural 45x20",
+   "Interiors 47x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 430,
+  "route": "/concepts/plinth/project/stair-house",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Plinth Architects 199x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "Index 56x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 768,
+  "route": "/concepts/atelier-09",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "DISCOVER THE HOUSE 163x17",
+   "VIEW ALL 68x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "Campaign piece 10px",
+   "New 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 768,
+  "route": "/concepts/atelier-09/all",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px",
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 768,
+  "route": "/concepts/atelier-09/product/camel-wrap-coat",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "WOMEN 73x17",
+   "Size guide 74x18",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 2,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 768,
+  "route": "/concepts/solene-table",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Menu 33x20",
+   "The Kitchen 71x20",
+   "Private Dining 82x20",
+   "Visit 27x20",
+   "See the full menu 112x18",
+   "Open directions in Google Maps 208x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 768,
+  "route": "/concepts/verdure",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Treatments 70x20",
+   "The Space 63x20",
+   "Visit 26x20"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 768,
+  "route": "/concepts/verdure/book",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Treatments 70x20",
+   "The Space 63x20",
+   "Visit 26x20",
+   "Back to Verdure 117x20",
+   "Back 31x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 768,
+  "route": "/concepts/kronos",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "RANGE 41x17",
+   "COMPARE 58x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 768,
+  "route": "/concepts/kronos/kr-1",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "RANGE 41x17",
+   "COMPARE 58x17",
+   "RANGE 65x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 3,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 768,
+  "route": "/concepts/plinth",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Plinth Architects 180x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "View project 97x20",
+   "All 15x20",
+   "Residential 65x20",
+   "Cultural 45x20",
+   "Interiors 47x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 768,
+  "route": "/concepts/plinth/project/stair-house",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Plinth Architects 180x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "Index 56x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1024,
+  "route": "/concepts/atelier-09",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "DISCOVER THE HOUSE 163x17",
+   "VIEW ALL 68x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "Campaign piece 10px",
+   "New 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1024,
+  "route": "/concepts/atelier-09/all",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px",
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1024,
+  "route": "/concepts/atelier-09/product/camel-wrap-coat",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "WOMEN 73x17",
+   "Size guide 74x18",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 2,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1024,
+  "route": "/concepts/solene-table",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Menu 33x20",
+   "The Kitchen 71x20",
+   "Private Dining 82x20",
+   "Visit 27x20",
+   "See the full menu 112x18",
+   "Open directions in Google Maps 208x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1024,
+  "route": "/concepts/verdure",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Treatments 70x20",
+   "The Space 63x20",
+   "Visit 26x20"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1024,
+  "route": "/concepts/verdure/book",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Treatments 70x20",
+   "The Space 63x20",
+   "Visit 26x20",
+   "Back to Verdure 117x20",
+   "Back 31x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1024,
+  "route": "/concepts/kronos",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "RANGE 41x17",
+   "COMPARE 58x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1024,
+  "route": "/concepts/kronos/kr-1",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "RANGE 41x17",
+   "COMPARE 58x17",
+   "RANGE 65x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 3,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1024,
+  "route": "/concepts/plinth",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Plinth Architects 244x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "View project 97x20",
+   "All 15x20",
+   "Residential 65x20",
+   "Cultural 45x20",
+   "Interiors 47x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1024,
+  "route": "/concepts/plinth/project/stair-house",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Plinth Architects 244x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "Index 56x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1280,
+  "route": "/concepts/atelier-09",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "DISCOVER THE HOUSE 163x17",
+   "VIEW ALL 68x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "Campaign piece 10px",
+   "New 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1280,
+  "route": "/concepts/atelier-09/all",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px",
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1280,
+  "route": "/concepts/atelier-09/product/camel-wrap-coat",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "WOMEN 73x17",
+   "Size guide 74x18",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 2,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1280,
+  "route": "/concepts/solene-table",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Menu 33x20",
+   "The Kitchen 71x20",
+   "Private Dining 82x20",
+   "Visit 27x20",
+   "See the full menu 112x18",
+   "Open directions in Google Maps 208x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1280,
+  "route": "/concepts/verdure",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Treatments 70x20",
+   "The Space 63x20",
+   "Visit 26x20"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1280,
+  "route": "/concepts/verdure/book",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Treatments 70x20",
+   "The Space 63x20",
+   "Visit 26x20",
+   "Back to Verdure 117x20",
+   "Back 31x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1280,
+  "route": "/concepts/kronos",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "RANGE 41x17",
+   "COMPARE 58x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1280,
+  "route": "/concepts/kronos/kr-1",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "RANGE 41x17",
+   "COMPARE 58x17",
+   "RANGE 65x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 3,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1280,
+  "route": "/concepts/plinth",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Plinth Architects 308x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "View project 97x20",
+   "All 15x20",
+   "Residential 65x20",
+   "Cultural 45x20",
+   "Interiors 47x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1280,
+  "route": "/concepts/plinth/project/stair-house",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Plinth Architects 308x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "Index 56x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1440,
+  "route": "/concepts/atelier-09",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "DISCOVER THE HOUSE 163x17",
+   "VIEW ALL 68x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "Campaign piece 10px",
+   "New 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1440,
+  "route": "/concepts/atelier-09/all",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px",
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1440,
+  "route": "/concepts/atelier-09/product/camel-wrap-coat",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "WOMEN 73x17",
+   "Size guide 74x18",
+   "Women 44x19",
+   "Men 25x19",
+   "Objects 44x19",
+   "All pieces 56x19",
+   "Our story 53x19",
+   "Book an appointment 121x19",
+   "Designed by PixelForge 135x19"
+  ],
+  "tiny": 2,
+  "tinyEx": [
+   "Campaign piece 10px",
+   "New 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1440,
+  "route": "/concepts/solene-table",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Menu 33x20",
+   "The Kitchen 71x20",
+   "Private Dining 82x20",
+   "Visit 27x20",
+   "See the full menu 112x18",
+   "Open directions in Google Maps 208x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1440,
+  "route": "/concepts/verdure",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Treatments 70x20",
+   "The Space 63x20",
+   "Visit 26x20"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1440,
+  "route": "/concepts/verdure/book",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Treatments 70x20",
+   "The Space 63x20",
+   "Visit 26x20",
+   "Back to Verdure 117x20",
+   "Back 31x21"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1440,
+  "route": "/concepts/kronos",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "RANGE 41x17",
+   "COMPARE 58x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 5,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1440,
+  "route": "/concepts/kronos/kr-1",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "RANGE 41x17",
+   "COMPARE 58x17",
+   "RANGE 65x17",
+   "PixelForge 69x15"
+  ],
+  "tiny": 3,
+  "tinyEx": [
+   "Headphones 10.5px",
+   "Speakers 10.5px",
+   "Speakers 10.5px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1440,
+  "route": "/concepts/plinth",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Plinth Architects 348x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "View project 97x20",
+   "All 15x20",
+   "Residential 65x20",
+   "Cultural 45x20",
+   "Interiors 47x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1440,
+  "route": "/concepts/plinth/project/stair-house",
+  "overflowX": 0,
+  "small": [
+   "PixelForge 77x17",
+   "Commission a site like this 141x17",
+   "Plinth Architects 348x23",
+   "Work 30x20",
+   "Practice 47x20",
+   "Contact 46x20",
+   "Index 56x20",
+   "PixelForge 59x14"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ }
+]

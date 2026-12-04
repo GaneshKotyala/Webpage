@@ -7,11 +7,8 @@ for (const [dev, w, h, mobile] of [['desktop', 1440, 900, false], ['tablet', 834
   await p.waitForTimeout(3300);
   await p.screenshot({ path: `${OUT}/${dev}-01-hero.jpg`, type: 'jpeg', quality: 82 });
   if (!mobile) {
-    const c = await p.locator('canvas').boundingBox();
-    await p.waitForTimeout(1500);
-    for (let i = 0; i <= 40; i++) { await p.mouse.move(c.x + c.width * (0.3 + i * 0.01), c.y + c.height * (0.45 + Math.sin(i / 5) * 0.2)); await p.waitForTimeout(16); }
-    await p.waitForTimeout(60);
-    await p.screenshot({ path: `${OUT}/${dev}-02-hero-refine.jpg`, type: 'jpeg', quality: 82 });
+    await p.getByRole('button', { name: /ATELIER 09/ }).first().click(); await p.waitForTimeout(2600);
+    await p.screenshot({ path: `${OUT}/${dev}-02-hero-atelier.jpg`, type: 'jpeg', quality: 82 });
     await p.mouse.move(2, 2);
   }
   const at = async (sel, n, off = 0) => { if (!mobile) await p.mouse.move(w - 3, 80); await p.evaluate(([s, o]) => window.scrollTo(0, document.querySelector(s).getBoundingClientRect().top + window.scrollY + o), [sel, off]); await p.waitForTimeout(1600); await p.screenshot({ path: `${OUT}/${dev}-${n}.jpg`, type: 'jpeg', quality: 82 }); };

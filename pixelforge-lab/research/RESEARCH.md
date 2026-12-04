@@ -144,7 +144,7 @@ Tech-signal caveat: a "custom cursor?" flag means the page has an element with "
   - Pentagram, Linear, Leica and The Row put the real thing (project, product, photograph) in the first screen.
   - Basic/Dept, Pawson and Obys show almost nothing above the fold. That works for famous studios and reads as empty for an unknown one.
 - **Index layouts for many items.**
-  - BIG (thumbnail index) and R. Nair (our own concept) show that a numbered list with previews scales better than card grids.
+  - BIG (thumbnail index) and Plinth Architects (our own concept) show that a numbered list with previews scales better than card grids.
   - Pentagram's "We design [x] for [y]" sentence filter is the cleverest service index we saw.
 - **Asymmetric 12-column grids with a narrow label column.**
   - Experimental Jetset, ITF and Snøhetta keep a thin left column for small labels and push content right.

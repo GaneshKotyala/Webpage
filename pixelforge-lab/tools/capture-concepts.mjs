@@ -8,6 +8,18 @@ const BASE = 'http://localhost:5178';
 const ZIP = ['a9-hero', 'a9-women-trench', 'a9-men-overcoat', 'a9-tote-travertine', 'st-breakfast', 'vd-console', 'kr-set-stone', 'rn-studio-desk'];
 const b = await chromium.launch();
 const report = [];
+const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null; // e.g. ONLY=verdure,plinth
+const want = (id) => !ONLY || ONLY.includes(id);
+// Verdure's hero photo (vd-console) is one of the watermark-cropped images: show the concept's own licensed
+// arched-mirror photograph (Unsplash, vd-arch-mirrors) in its place.
+async function swapVerdure(page) {
+  await page.evaluate(() => {
+    document.querySelectorAll('img, source').forEach((el) => {
+      for (const a of ['src', 'srcset']) { const v = el.getAttribute(a); if (v && v.includes('vd-console')) el.setAttribute(a, v.split('vd-console').join('vd-arch-mirrors')); }
+    });
+  });
+  await page.waitForLoadState('networkidle'); await page.waitForTimeout(800);
+}
 
 async function hideZip(page) {
   return page.evaluate((zip) => {
@@ -67,23 +79,28 @@ const mob = await b.newContext({ viewport: { width: 390, height: 844 }, deviceSc
 const deskLong = await b.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
 
 // ATELIER 09
-let p = await open(desk, '/concepts/atelier-09/product/camel-wrap-coat', pickSize); await shot(p, 'atelier-product');
+let p;
+if (want('atelier')) {
+p = await open(desk, '/concepts/atelier-09/product/camel-wrap-coat', pickSize); await shot(p, 'atelier-product');
 await p.getByRole('button', { name: /add to bag/i }).first().click(); await p.waitForTimeout(400);
 const bagBtn = p.getByRole('button', { name: /bag/i }).first(); await bagBtn.click().catch(() => {});
 await shot(p, 'atelier-bag'); await p.close();
 p = await open(desk, '/concepts/atelier-09/all', hideZip); await shot(p, 'atelier-collection'); await p.close();
 p = await open(deskLong, '/concepts/atelier-09/all', hideZip); await long(p, 'atelier-long', 4); await p.close();
 p = await open(mob, '/concepts/atelier-09/product/camel-wrap-coat'); await shot(p, 'atelier-m'); await p.close();
-
-// Solène, Verdure, KRONOS, R. Nair
-for (const [id, path] of [['solene', '/concepts/solene-table'], ['verdure', '/concepts/verdure'], ['kronos', '/concepts/kronos'], ['nair', '/concepts/r-nair']]) {
-  p = await open(desk, path, async (pg) => { await hideZip(pg); if (id === 'verdure') { await pg.evaluate(() => window.scrollTo(0, 860)); } }); await shot(p, `${id}-home`); await p.close();
-  p = await open(mob, path, hideZip); await shot(p, `${id}-m`); await p.close();
-  p = await open(deskLong, path, hideZip); await long(p, `${id}-long`, 5); await p.close();
 }
-p = await open(desk, '/concepts/solene-table/menu'); await shot(p, 'solene-menu'); await p.close();
-p = await open(desk, '/concepts/verdure/book'); await shot(p, 'verdure-book'); await p.close();
 
-fs.writeFileSync(`${OUT}/capture-report.json`, JSON.stringify(report, null, 1));
+// Solène, Verdure, KRONOS, Plinth Architects
+for (const [id, path] of [['solene', '/concepts/solene-table'], ['verdure', '/concepts/verdure'], ['kronos', '/concepts/kronos'], ['plinth', '/concepts/plinth']]) {
+  if (!want(id)) continue;
+  const prep = async (pg) => { if (id === 'verdure') await swapVerdure(pg); await hideZip(pg); };
+  p = await open(desk, path, prep); await shot(p, `${id}-home`); await p.close();
+  p = await open(mob, path, prep); await shot(p, `${id}-m`); await p.close();
+  p = await open(deskLong, path, prep); await long(p, `${id}-long`, 5); await p.close();
+}
+if (want('solene')) { p = await open(desk, '/concepts/solene-table/menu'); await shot(p, 'solene-menu'); await p.close(); }
+if (want('verdure')) { p = await open(desk, '/concepts/verdure/book'); await shot(p, 'verdure-book'); await p.close(); }
+
+fs.writeFileSync(`${OUT}/capture-report${ONLY ? '-' + ONLY.join('-') : ''}.json`, JSON.stringify(report, null, 1));
 console.log(JSON.stringify(report.filter((r) => r.zipVisible.length)));
 await b.close();

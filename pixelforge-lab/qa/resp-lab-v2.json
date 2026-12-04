@@ -1,0 +1,206 @@
+[
+ {
+  "w": 360,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "INPUT 1x1",
+   "INPUT 16x16",
+   "Services 58x16",
+   "Work 34x16",
+   "Process 55x16",
+   "FAQ 30x16",
+   "Contact 53x16",
+   "hello@pixelforge.studio 157x16",
+   "Send a project brief 128x16",
+   "Back to top 93x22"
+  ],
+  "tiny": 35,
+  "tinyEx": [
+   "0 10px",
+   "1 10px",
+   "0 10px",
+   "2 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 390,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "INPUT 1x1",
+   "INPUT 16x16",
+   "Services 58x16",
+   "Work 34x16",
+   "Process 55x16",
+   "FAQ 30x16",
+   "Contact 53x16",
+   "hello@pixelforge.studio 157x16",
+   "Send a project brief 128x16",
+   "Back to top 93x22"
+  ],
+  "tiny": 35,
+  "tinyEx": [
+   "0 10px",
+   "1 10px",
+   "0 10px",
+   "2 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 430,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "INPUT 1x1",
+   "INPUT 16x16",
+   "Services 58x16",
+   "Work 34x16",
+   "Process 55x16",
+   "FAQ 30x16",
+   "Contact 53x16",
+   "hello@pixelforge.studio 157x16",
+   "Send a project brief 128x16",
+   "Back to top 93x22"
+  ],
+  "tiny": 35,
+  "tinyEx": [
+   "0 10px",
+   "1 10px",
+   "0 10px",
+   "2 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 768,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "01\nServices 72x22",
+   "02\nWork 50x22",
+   "03\nProcess 69x22",
+   "04\nFAQ 46x22",
+   "INPUT 1x1",
+   "INPUT 16x16",
+   "Services 58x16",
+   "Work 34x16",
+   "Process 55x16",
+   "FAQ 30x16",
+   "Contact 53x16",
+   "hello@pixelforge.studio 157x16",
+   "Send a project brief 128x16",
+   "Back to top 93x22"
+  ],
+  "tiny": 46,
+  "tinyEx": [
+   "0 10px",
+   "1 10px",
+   "0 10px",
+   "2 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1024,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "01\nServices 72x22",
+   "02\nWork 50x22",
+   "03\nProcess 69x22",
+   "04\nFAQ 46x22",
+   "Discuss a business site 182x23",
+   "Scroll through the concept 201x23",
+   "INPUT 1x1",
+   "INPUT 16x16",
+   "Services 58x16",
+   "Work 34x16",
+   "Process 55x16",
+   "FAQ 30x16",
+   "Contact 53x16",
+   "hello@pixelforge.studio 157x16",
+   "Send a project brief 128x16",
+   "Back to top 93x22"
+  ],
+  "tiny": 26,
+  "tinyEx": [
+   "0 10px",
+   "1 10px",
+   "0 10px",
+   "2 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1280,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "01\nServices 72x22",
+   "02\nWork 50x22",
+   "03\nProcess 69x22",
+   "04\nFAQ 46x22",
+   "Discuss a business site 182x23",
+   "Scroll through the concept 201x23",
+   "INPUT 1x1",
+   "INPUT 16x16",
+   "Services 58x16",
+   "Work 34x16",
+   "Process 55x16",
+   "FAQ 30x16",
+   "Contact 53x16",
+   "hello@pixelforge.studio 157x16",
+   "Send a project brief 128x16",
+   "Back to top 93x22"
+  ],
+  "tiny": 26,
+  "tinyEx": [
+   "0 10px",
+   "1 10px",
+   "0 10px",
+   "2 10px"
+  ],
+  "outside": []
+ },
+ {
+  "w": 1440,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "01\nServices 72x22",
+   "02\nWork 50x22",
+   "03\nProcess 69x22",
+   "04\nFAQ 46x22",
+   "Discuss a business site 182x23",
+   "Scroll through the concept 201x23",
+   "INPUT 1x1",
+   "INPUT 16x16",
+   "Services 58x16",
+   "Work 34x16",
+   "Process 55x16",
+   "FAQ 30x16",
+   "Contact 53x16",
+   "hello@pixelforge.studio 157x16",
+   "Send a project brief 128x16",
+   "Back to top 93x22"
+  ],
+  "tiny": 26,
+  "tinyEx": [
+   "0 10px",
+   "1 10px",
+   "0 10px",
+   "2 10px"
+  ],
+  "outside": []
+ }
+]

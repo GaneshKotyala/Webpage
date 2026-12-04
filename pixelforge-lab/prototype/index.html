@@ -5,9 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#F1EFEA" />
     <meta name="robots" content="noindex" />
-    <title>PixelForge — Landing page prototype (for review)</title>
+    <title>PixelForge — Websites that work for a living</title>
     <meta name="description" content="PixelForge designs and builds websites, storefronts and landing pages for small and medium-sized businesses in India." />
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- Link previews (WhatsApp, LinkedIn, X). scripts/postbuild.mjs makes these URLs absolute when SITE_URL is set. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PixelForge" />
+    <meta property="og:title" content="PixelForge — Websites that work for a living" />
+    <meta property="og:description" content="Websites, online stores and landing pages for small and growing businesses. Built for the phone, connected to WhatsApp." />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The PixelForge homepage: Websites that work for a living" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // Preload the hero screenshots only on the landing page (concept routes have their own images).
+      if (location.pathname === '/') {
+        [['/shots/kronos-m-780.webp', '(max-width: 767px)'], ['/shots/kronos-home-1600.webp', '(min-width: 768px)'], ['/shots/kronos-m-390.webp', '(min-width: 768px)']].forEach(function (p) {
+          var l = document.createElement('link'); l.rel = 'preload'; l.as = 'image'; l.href = p[0]; l.media = p[1]; l.setAttribute('fetchpriority', 'high'); document.head.appendChild(l);
+        });
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

@@ -1,10 +1,14 @@
-# PixelForge — landing page prototype ("The Forge")
+# PixelForge lab: landing page and concept sites
 
-This is a standalone prototype of the recommended creative direction, **for review only**.
-
+A standalone, routed prototype of "The Forge" landing page together with the five concept sites, for review.
 - It has its own `package.json`, dependencies, styles and assets.
-- It shares no code with the production site in `../../pixelforge-rebuild`, and nothing in production was changed.
-- `noindex` is set, and the page says it is a prototype.
+- The production site in `../../pixelforge-rebuild` is only read from, never written to.
+- `noindex` is set.
+- Backups: the single-page version is in `../_backup/prototype-v2-2026-12-03/`, and the state before round 4 is in `../_backup/prototype-v3-2026-12-03/`.
+
+## Deploy
+
+See `DEPLOY.md`: host settings, environment variables (`SITE_URL`, `INDEX`), a host comparison, and the checklist before going live. Nothing has been deployed.
 
 ## Run it
 
@@ -16,47 +20,120 @@ npm run build      # type-check + production build to dist/
 npm run preview    # serve the build on http://localhost:5181
 ```
 
-The build uses relative paths (`base: './'`), so `dist/` can be opened from any static host or sub-folder.
+The app uses client-side routing with `base: '/'`, so it must be served from the root of a host:
+- `vite dev` and `vite preview` fall back to `index.html` for every path.
+- For deployment, `public/_redirects` (Netlify) and `vercel.json` (Vercel) do the same, so deep links and refreshes work.
 
-## What is in it
+## Routes
 
-| Section | What it does |
+Full table: `../reports/ROUTE_MAP.md`.
+
+| Route | Page |
 |---|---|
-| Navigation | Hides on scroll down and returns on scroll up. Mobile has a full-screen menu that closes on Escape or link choice and returns focus. Skip link. |
-| Hero | Three-line headline with a width-axis "forge" animation. **ForgeCanvas** shows a real concept site as pixels: move or drag across to refine it, with an ember edge while heating, then it cools back. Three concepts can be switched; each switch re-forges the grid in a wave. |
-| Studio | Scroll-linked reading reveal, plus three plain commitments. |
-| Services | Numbered index of five services. Hover shows a cursor-following preview on desktop. Click expands details: what you get, who it suits, and a "Discuss" button that pre-selects the service in the enquiry form. Add-ons listed below. |
-| Selected work | Pinned horizontal sequence of five concept sites on desktop; a vertical list on tablet, phone and under reduced motion. "Scroll through the concept" opens a full-page viewer (dialog, Escape, focus return). |
-| ATELIER 09 | Width-on-scroll title. Four-step flow (Browse, Choose, Bag, Order) as accessible tabs with arrow keys. Auto-advances while visible until the visitor takes over. The Order step shows the exact WhatsApp message format the concept generates. |
-| Process | Four stages. A sticky heading with a "pixel meter" tracks the current stage. |
-| Why PixelForge | Five commitments and an honest note on why there are no testimonials. |
-| FAQ | Accordion. |
-| Enquiry | Validated form: name, business, email or phone, optional services, message, reply preference. Produces a written brief, then offers **Send by email** (or WhatsApp once a number is set), **Copy brief** and **Edit**. There is no backend. |
-| Footer | Giant wordmark whose letters widen near the pointer. |
+| `/` | PixelForge landing (sections `#services`, `#work`, `#atelier`, `#process`, `#why`, `#faq`, `#contact`) |
+| `/concepts/atelier-09` (+ `/all`, `/women`, `/men`, `/objects`, `/story`, `/product/:slug`) | ATELIER 09 storefront |
+| `/concepts/solene-table` (+ `/menu`) | Solène Table restaurant |
+| `/concepts/verdure` (+ `/book`) | Verdure salon |
+| `/concepts/kronos` (+ `/:id`) | KRONOS electronics |
+| `/concepts/plinth` (+ `/project/:slug`) | Plinth Architects |
+| `/concepts/r-nair/*` | Redirects to the same page under `/concepts/plinth` |
+| anything else | 404 with links back |
+
+## Round 4 (visual refinement, routing, interaction and QA)
+
+**Visual refinement.** Details and before/after screenshots are in `../reports/VISUAL_REFINEMENT_REPORT.md`.
+- **Hero.** A redesign was tried and then reverted at your request. The hero is the round-3 version; the alternative is in `../_backup/hero-round4-alternative/`.
+- **Process.** The boxed cards are now an open timeline. The pixel meter and You/We split are kept.
+- **Why.** Each number now sits beside its title, with the explanation in the remaining columns.
+- Services, Process and Why headings now share one scale and one left edge.
+
+**Images** (details in `../reports/IMAGE_AUDIT.md`):
+- Three KRONOS photographs showed real manufacturers' logos. They are deleted, and the Monolith and B-5 are now original SVG illustrations that follow the selected finish.
+- A Plinth project no longer reuses another project's photograph.
+- ATELIER fit notes no longer state model measurements.
+
+**Demo honesty.** Every WhatsApp action on a concept site has a "Concept demo" note (`src/concepts/components/DemoNote.tsx`). It says that nothing is ordered, reserved, booked or received. Stock and availability are never described as live.
+
+**QA:**
+- `suite.mjs` now crawls every control on all 38 routes, checking for dead links, buttons without handlers, missing names, `noopener` and demo notes.
+- New checks: the illustrated models (KR-06) and the hero readout.
+- `perf.mjs` samples bytes, CLS and LCP.
+
+## Typography
+
+Every family is self-hosted through Fontsource and licensed under SIL OFL 1.1, which allows commercial use. Each concept's fonts load only with that concept's code.
+
+| Role (landing) | Family | Weight | Size / line height / tracking |
+|---|---|---|---|
+| Hero headline | Archivo, width axis 112 ("Websites" animates from 62); "that work" at width 100 | 780 | phone `clamp(44px, 18cqw, 92px)`, tablet `min(104px, 15cqw)`, desktop `min(124px, 18.9cqw)`; 0.92; -0.045em |
+| Hero accent ("for a living.") | Newsreader italic, colour ember #FF4F1A | 330 | headline size, -0.035em |
+| Section headings (h2) | Archivo, width 112 | 780 (`.display`) | `clamp(44px, 7vw, 112px)` for Services, Process and Why, 0.86, -0.045em. Contact (largest), Work, FAQ (quietest) and the ATELIER title differ on purpose; see the report |
+| Stage and row titles (h3) | Archivo, width 118 | 720 | `clamp(40px, 4vw, 60px)`, 0.92, -0.045em |
+| Body | Archivo, width 100 | 400 | 16px, 1.55 |
+| Labels, numbers, captions | JetBrains Mono, uppercase | 400 | 11px, 1.5, +0.08em (the minimum text size anywhere) |
+| Buttons | Archivo | 500 | 15px, 52px tall |
+
+| Concept | Display | Text |
+|---|---|---|
+| ATELIER 09 | Bodoni Moda | Jost |
+| Solène Table | Fraunces | DM Sans |
+| Verdure | Cormorant | Manrope |
+| KRONOS | Space Grotesk | JetBrains Mono |
+| Plinth | Archivo | Archivo |
+
+## What changed in round 3
+
+- **Hero.** A draggable "forge seam": raw pixels on one side and the finished page on the other.
+  - It works by mouse (drag or hover), touch (sideways drag; a vertical swipe still scrolls) and keyboard (a slider: arrow keys, Home, End).
+  - A Replay control re-runs the forge.
+  - Phones get their own composition: the phone frame is the stage, with the concept list beside it.
+- **Concept sites live in this app** (`src/concepts/`), so "Open the … site" opens the real, working concept. Their fonts are self-hosted.
+- **Images.** The eight watermark-cropped images are gone, replaced with licensed photographs. The soft, CSS-zoomed "detail" crops were removed.
+- **Interaction gaps closed:**
+  - ATELIER 09: Home link, Clear filters, gallery previous/next, Continue shopping, total in the order.
+  - Solène and Verdure: arrow-key tabs.
+  - Verdure and KRONOS: phone menus.
+  - Plinth: previous project, and thumbnails on touch.
+  - Every "Start a project" lands in the form with the cursor in the first field.
+- **Type and targets.** Nothing smaller than 11 px; interactive targets of at least 24 px, and 44 px for primary controls.
+- **Honest contact.** The studio email is confirmed (`SITE.confirmed` is `true`); no WhatsApp number is set.
+  - On Netlify the form sends the brief; elsewhere "Open in your email app" opens the visitor's own app with the brief filled in, and says it is sent only when they press send.
+  - The email is shown beside the form and in the footer.
+  - If `SITE.confirmed` is set back to `false`, no address or link is shown and the form only prepares a brief to copy.
 
 ## Configuration
 
 `src/data/content.ts`:
-- `SITE.email` (placeholder).
-- `SITE.whatsappNumber` (empty, so email is used).
-- All copy is in the same file.
+- `SITE.email`: the studio email, supplied by the owner.
+- `SITE.whatsappNumber`: digits with country code.
+- `SITE.confirmed`: set to `true` only when the details are real. The email then shows beside the form and in the footer.
+- All landing copy is in the same file.
+
+Build environment:
+- `VITE_FORMS=netlify`: the enquiry form posts to Netlify Forms (`netlify.toml` sets it). Without it, the form prepares a brief to copy.
+- `SITE_URL`, `INDEX`: see `DEPLOY.md`.
 
 ## Structure
 
 ```
 src/
-  components/   Nav, Hero, ForgeCanvas, Studio, Services, Work, Atelier, Process, Why, Faq, Contact, Footer
-  data/         content.ts (copy), shots.json (image sizes, generated)
-  lib/          shot.tsx (responsive WebP), motion.ts (easing, reduced-motion hook, enquiry helper)
-scripts/
-  images.mjs    assets-src/*.png -> public/shots/*.webp (responsive widths, stitched long pages)
-  sheet.mjs     contact-sheet helper used for review images
+  App.tsx            routes (lazy-loaded concepts), ScrollManager
+  pages/             Landing, NotFound
+  components/        landing sections: Nav, Hero, ForgeSeam, Studio, Services, Work, Atelier, Process, Why, Faq, Contact, Footer, MobileCta
+  concepts/          the five concept sites (copied from production, then adapted), with their own lib/, components/ (ConceptBar, MobileMenu) and data/
+  lib/               routes.ts, ScrollManager.tsx, shot.tsx, motion.ts, useMedia.ts, fit.ts
+public/
+  img/               concept photographs (licensed; see CREDITS.md)
+  shots/             screenshots of the concept sites for the landing page
+scripts/images.mjs   assets-src/*.png -> public/shots/*.webp
 ```
 
-Concept screenshots were captured from the production build with `../tools/capture-concepts.mjs`.
+QA scripts live in `../qa`:
+- `suite.mjs`: Playwright interaction and route suite.
+- `responsive.mjs`: seven widths.
+- `crawl.mjs`: control inventory (the suite's CT checks are the enforced version).
+- `perf.mjs`: transfer size, lazy images, CLS and LCP per route.
+- `img-usage.mjs`: where each photograph is referenced.
+- `capture-lab.mjs`: screenshots for the landing page.
 
-## Dependencies
-
-- React 18, Framer Motion 11 and Lucide.
-- Fonts from Fontsource, self-hosted and OFL-licensed: Archivo variable (wdth + wght), Newsreader italic variable and JetBrains Mono variable.
-- **No three.js, no GSAP and no smooth-scroll library.** `RESEARCH.md` and `DIRECTIONS.md` explain why.
+Results are in `../reports/`.

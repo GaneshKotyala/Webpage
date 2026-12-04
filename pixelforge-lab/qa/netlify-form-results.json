@@ -1,0 +1,62 @@
+{
+ "base": "http://localhost:5182",
+ "at": "2026-12-04T05:46:55.979Z",
+ "results": [
+  {
+   "id": "NF-01",
+   "label": "Netlify: form definition is deployed",
+   "profile": "desktop",
+   "result": "PASS",
+   "actual": "__forms.html served with form \"brief\", data-netlify and all 8 fields"
+  },
+  {
+   "id": "NF-02",
+   "label": "Netlify: valid brief is sent",
+   "profile": "desktop",
+   "result": "PASS",
+   "actual": "POST /__forms.html with form-name=brief and all fields (reply=WhatsApp); \"Thank you, Asha\" shown; Send another resets"
+  },
+  {
+   "id": "NF-03",
+   "label": "Netlify: failed send keeps the brief",
+   "profile": "desktop",
+   "result": "PASS",
+   "actual": "server error: \"Not sent yet\" alert, brief kept to copy; Edit keeps the typed fields"
+  },
+  {
+   "id": "NF-04",
+   "label": "Netlify: validation still blocks bad input",
+   "profile": "desktop",
+   "result": "PASS",
+   "actual": "empty submit: field errors, nothing posted; honeypot field hidden"
+  },
+  {
+   "id": "NF-01",
+   "label": "Netlify: form definition is deployed",
+   "profile": "mobile",
+   "result": "PASS",
+   "actual": "__forms.html served with form \"brief\", data-netlify and all 8 fields"
+  },
+  {
+   "id": "NF-02",
+   "label": "Netlify: valid brief is sent",
+   "profile": "mobile",
+   "result": "PASS",
+   "actual": "POST /__forms.html with form-name=brief and all fields (reply=WhatsApp); \"Thank you, Asha\" shown; Send another resets"
+  },
+  {
+   "id": "NF-03",
+   "label": "Netlify: failed send keeps the brief",
+   "profile": "mobile",
+   "result": "PASS",
+   "actual": "server error: \"Not sent yet\" alert, brief kept to copy; Edit keeps the typed fields"
+  },
+  {
+   "id": "NF-04",
+   "label": "Netlify: validation still blocks bad input",
+   "profile": "mobile",
+   "result": "PASS",
+   "actual": "empty submit: field errors, nothing posted; honeypot field hidden"
+  }
+ ]
+}

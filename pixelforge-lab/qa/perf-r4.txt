@@ -1,0 +1,16 @@
+desktop  /                                            js  365 css  76 font  190 img   203 +scroll   190 imgs 7/14 lazy 11 LCP 2090 CLS 0.0086 -> 0.0086 long 802
+desktop  /concepts/atelier-09                         js  422 css  83 font  212 img   478 +scroll   262 imgs 12/17 lazy 16 LCP 406 CLS 0.0002 -> 0.0002 long 215
+desktop  /concepts/atelier-09/product/camel-wrap-coat js  422 css  83 font  159 img   296 +scroll     0 imgs 6/6 lazy 4 LCP 257 CLS 0.0094 -> 0.0094 long 77
+desktop  /concepts/solene-table                       js  829 css  78 font  269 img   682 +scroll     0 imgs 9/9 lazy 8 LCP 314 CLS 0.0186 -> 0.0186 long 221
+desktop  /concepts/verdure                            js  393 css  84 font  184 img   248 +scroll     0 imgs 6/6 lazy 5 LCP 305 CLS 0.0048 -> 0.0048 long 87
+desktop  /concepts/kronos                             js  400 css  77 font  149 img   182 +scroll     0 imgs 4/4 lazy 3 LCP 1982 CLS 0.0025 -> 0.0025 long 127
+desktop  /concepts/kronos/monolith                    js  400 css  77 font  149 img    12 +scroll     0 imgs 2/2 lazy 2 LCP 334 CLS 0.0013 -> 0.0013 long 119
+desktop  /concepts/plinth                             js  390 css  76 font   88 img    91 +scroll     0 imgs 2/8 lazy 7 LCP 255 CLS 0 -> 0 long 79
+mobile   /                                            js  365 css  76 font  190 img   360 +scroll    31 imgs 11/12 lazy 10 LCP 1743 CLS 0.0124 -> 0.0124 long 394
+mobile   /concepts/atelier-09                         js  422 css  83 font  212 img   265 +scroll    87 imgs 14/17 lazy 16 LCP 274 CLS 0 -> 0 long 101
+mobile   /concepts/atelier-09/product/camel-wrap-coat js  422 css  83 font  159 img   105 +scroll     0 imgs 6/6 lazy 4 LCP 234 CLS 0 -> 0 long 72
+mobile   /concepts/solene-table                       js  394 css  78 font  269 img   309 +scroll     0 imgs 9/9 lazy 8 LCP 382 CLS 0 -> 0 long 232
+mobile   /concepts/verdure                            js  393 css  84 font  184 img   155 +scroll     0 imgs 5/6 lazy 5 LCP 388 CLS 0 -> 0 long 121
+mobile   /concepts/kronos                             js  400 css  77 font  149 img    64 +scroll     0 imgs 4/4 lazy 3 LCP 1918 CLS 0 -> 0 long 123
+mobile   /concepts/kronos/monolith                    js  400 css  77 font  149 img    12 +scroll     0 imgs 2/2 lazy 2 LCP 260 CLS 0 -> 0 long 95
+mobile   /concepts/plinth                             js  390 css  76 font   88 img    88 +scroll     0 imgs 8/8 lazy 7 LCP 280 CLS 0 -> 0 long 110

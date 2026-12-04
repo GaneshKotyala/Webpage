@@ -1,0 +1,93 @@
+[
+ {
+  "w": 360,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "INPUT 1x1",
+   "INPUT 16x16"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 390,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "INPUT 1x1",
+   "INPUT 16x16"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 430,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "INPUT 1x1",
+   "INPUT 16x16"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 768,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "INPUT 1x1",
+   "INPUT 16x16"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1024,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "INPUT 1x1",
+   "INPUT 16x16"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1280,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "INPUT 1x1",
+   "INPUT 16x16"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ },
+ {
+  "w": 1440,
+  "route": "/",
+  "overflowX": 0,
+  "small": [
+   "Skip to content 1x1",
+   "INPUT 1x1",
+   "INPUT 16x16"
+  ],
+  "tiny": 0,
+  "tinyEx": [],
+  "outside": []
+ }
+]

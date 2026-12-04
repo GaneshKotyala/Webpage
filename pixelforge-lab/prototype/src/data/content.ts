@@ -1,10 +1,28 @@
+/**
+ * Studio contact details.
+ * - email: supplied by the owner on 3 December 2026 (replaces the placeholder hello@pixelforge.studio).
+ * - whatsappNumber: not supplied; leave empty until the owner gives one.
+ * While `confirmed` is false the site never shows the address or links to it. On Netlify the enquiry form
+ * still sends briefs (see formService below); elsewhere it prepares a brief to copy and says nothing is sent.
+ */
 export const SITE = {
   name: 'PixelForge',
-  email: 'hello@pixelforge.studio', // placeholder: confirm before launch
-  whatsappNumber: '', // digits with country code; empty = email fallback
+  email: 'ganeshkotyala7@gmail.com', // supplied by the owner
+  whatsappNumber: '', // digits with country code, e.g. 919876543210
+  confirmed: true, // true only when the email (and WhatsApp number, if any) are real
 };
 
-export const hasWhatsApp = SITE.whatsappNumber.replace(/\D/g, '').length >= 8;
+/**
+ * The enquiry form posts to Netlify Forms when the build sets VITE_FORMS=netlify (netlify.toml does this).
+ * Elsewhere (local dev, vite preview, other hosts) there is no form service, so the form prepares the brief to copy.
+ * The static copy of the form that Netlify needs is public/__forms.html: keep its field names in step with Contact.tsx.
+ */
+export const formService: 'netlify' | null = import.meta.env.VITE_FORMS === 'netlify' ? 'netlify' : null;
+export const FORM_NAME = 'brief';
+
+export const hasWhatsApp = SITE.confirmed && SITE.whatsappNumber.replace(/\D/g, '').length >= 8;
+/** true when there is a real destination for messages */
+export const contactReady = SITE.confirmed && (hasWhatsApp || /@/.test(SITE.email));
 
 export function contactUrl(message: string, subject = 'Project enquiry') {
   if (hasWhatsApp) return `https://wa.me/${SITE.whatsappNumber.replace(/\D/g, '')}?text=${encodeURIComponent(message)}`;
@@ -65,8 +83,8 @@ export const SERVICES: Service[] = [
     line: 'Let the work speak, and make it easy to commission you.',
     includes: ['Project index and case pages', 'Profile and practice', 'Press and publications', 'Commission enquiries'],
     for: 'Architects, photographers, designers, consultants',
-    shot: 'nair-home',
-    shotAlt: 'R. Nair Architects concept: index of projects with a large preview image',
+    shot: 'plinth-home',
+    shotAlt: 'Plinth Architects concept: homepage with a large photograph of a concrete stair',
   },
   {
     id: 'redesign',
@@ -76,8 +94,8 @@ export const SERVICES: Service[] = [
     line: 'Keep what works. Rebuild what is holding you back.',
     includes: ['Review of the current site', 'Content and structure plan', 'New visual design', 'Careful migration and launch'],
     for: 'Slow, dated or hard-to-update websites',
-    shot: 'verdure-book',
-    shotAlt: 'Verdure concept: calm salon homepage with a treatment menu',
+    shot: 'verdure-home',
+    shotAlt: 'Verdure concept: calm salon homepage with an arched photograph of the salon',
   },
 ];
 
@@ -96,7 +114,6 @@ export interface Work {
   line: string;
   shot: string;
   mobile: string;
-  long: string;
   built: string[];
   bg: string;
   fg: string;
@@ -110,7 +127,6 @@ export const WORK: Work[] = [
     line: 'An editorial storefront with collections, sizes, a bag and WhatsApp ordering.',
     shot: 'atelier-product',
     mobile: 'atelier-m',
-    long: 'atelier-long',
     built: ['Collections and filters', 'Product galleries', 'Size guide', 'Persistent bag', 'WhatsApp order'],
     bg: '#E9E4DB',
     fg: '#16140F',
@@ -122,7 +138,6 @@ export const WORK: Work[] = [
     line: 'A seasonal menu, opening hours, a map and table requests that know when the kitchen is closed.',
     shot: 'solene-home',
     mobile: 'solene-m',
-    long: 'solene-long',
     built: ['Menu by service', 'Printable menu', 'Table request', 'Google Maps'],
     bg: '#2A1F18',
     fg: '#F2E8DA',
@@ -132,12 +147,11 @@ export const WORK: Work[] = [
     brand: 'Verdure',
     industry: 'Salon',
     line: 'A treatment menu you can pick from, then a four-step appointment request.',
-    shot: 'verdure-book',
+    shot: 'verdure-home',
     mobile: 'verdure-m',
-    long: 'verdure-long',
-    built: ['Treatment menu', 'Saved selection', 'Four-step booking', 'WhatsApp confirmation'],
-    bg: '#DFE2D8',
-    fg: '#232A23',
+    built: ['Treatment menu', 'Saved selection', 'Four-step booking', 'WhatsApp request'],
+    bg: '#D9DED0',
+    fg: '#1F271F',
   },
   {
     id: 'kronos',
@@ -146,20 +160,18 @@ export const WORK: Work[] = [
     line: 'A precise product range with spec sheets, side-by-side comparison and availability requests.',
     shot: 'kronos-home',
     mobile: 'kronos-m',
-    long: 'kronos-long',
     built: ['Product range', 'Compare models', 'Spec pages', 'Availability request'],
     bg: '#0E0F10',
     fg: '#E9ECEE',
   },
   {
-    id: 'nair',
-    brand: 'R. Nair Architects',
+    id: 'plinth',
+    brand: 'Plinth Architects',
     industry: 'Portfolio',
     line: 'An index of buildings with cursor previews, case pages and commission enquiries.',
-    shot: 'nair-home',
-    mobile: 'nair-m',
-    long: 'nair-long',
-    built: ['Project index', 'Hover previews', 'Case pages', 'Commission form'],
+    shot: 'plinth-home',
+    mobile: 'plinth-m',
+    built: ['Project index', 'Image previews', 'Case pages', 'Commission form'],
     bg: '#FFFFFF',
     fg: '#111111',
   },

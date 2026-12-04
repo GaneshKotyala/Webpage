@@ -1,8 +1,11 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useInView, useScroll, useTransform } from 'framer-motion';
+import { Link } from 'react-router-dom';
+import { ArrowUpRight } from 'lucide-react';
 import { ATELIER_STEPS } from '../data/content';
 import { Shot } from '../lib/shot';
 import { ease, useReduced } from '../lib/motion';
+import { useFitSize } from '../lib/fit';
 import { SectionLabel } from './Studio';
 
 const ORDER = 'Hello ATELIER 09, I would like to order:\n\n• Camel Wrap Coat (A09-W03) — Camel, size S × 1\n\nPlease confirm availability and delivery. Thank you.';
@@ -18,7 +21,7 @@ function OrderCard() {
             <div><p className="text-[13px] font-semibold leading-tight">ATELIER 09</p><p className="text-[11px] text-black/50">Shop number</p></div>
           </div>
           <div className="min-h-[260px] space-y-3 p-4">
-            <p className="mx-auto w-fit rounded-full bg-black/5 px-3 py-1 text-[10px] text-black/50">Message ready to send</p>
+            <p className="mx-auto w-fit rounded-full bg-black/5 px-3 py-1 text-[11px] text-black/50">Message ready to send</p>
             <p className="ml-auto max-w-[88%] whitespace-pre-line rounded-[14px] rounded-br-[4px] bg-white px-3.5 py-3 text-[13px] leading-[1.45] shadow-sm">{ORDER}</p>
           </div>
         </div>
@@ -34,6 +37,8 @@ export default function Atelier() {
   const sec = useRef<HTMLElement>(null);
   const inView = useInView(sec, { amount: 0.35 });
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
+  const title = useRef<HTMLHeadingElement>(null);
+  const titleSize = useFitSize(title, { wdth: 125, max: 270, fill: 0.99 });
   const { scrollYProgress } = useScroll({ target: sec, offset: ['start end', 'start start'] });
   const wdth = useTransform(scrollYProgress, [0, 1], [62, 125]);
   const fvs = useTransform(wdth, (v) => `'wdth' ${v.toFixed(1)}`);
@@ -60,7 +65,7 @@ export default function Atelier() {
           <SectionLabel no="04">Featured concept</SectionLabel>
           <p className="mono text-graphite">Fashion · e-commerce · fictional brand</p>
         </div>
-        <h2 id="atelier-title" className="mt-6 whitespace-nowrap text-[clamp(64px,15.5vw,270px)] font-[300] leading-[0.82] tracking-[-0.055em]">
+        <h2 ref={title} id="atelier-title" style={titleSize ? { fontSize: titleSize } : undefined} className="mt-6 whitespace-nowrap text-[clamp(40px,11vw,200px)] font-[300] leading-[0.82] tracking-[-0.055em]">
           <motion.span className="block" style={{ fontVariationSettings: reduced ? "'wdth' 100" : fvs }}>ATELIER 09</motion.span>
         </h2>
         <div className="mt-8 grid gap-y-6 lg:grid-cols-12">
@@ -68,8 +73,13 @@ export default function Atelier() {
             A storefront from first glance to finished order. <span className="serif-i">The kind of shop a small label can run from a phone.</span>
           </p>
           <p className="max-w-[28rem] text-[15px] leading-relaxed text-graphite lg:col-span-4 lg:col-start-9">
-            Fifteen products, four collections, size guidance and a bag that survives a closed tab. Orders arrive on WhatsApp, already written, so there is no payment gateway to set up on day one.
+            Fourteen products, four collections, size guidance and a bag that survives a closed tab. Orders arrive on WhatsApp, already written, so there is no payment gateway to set up on day one.
           </p>
+          <div className="lg:col-span-4 lg:col-start-9">
+            <Link to="/concepts/atelier-09" className="btn btn-ink group">
+              Open the ATELIER 09 shop <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
+            </Link>
+          </div>
         </div>
 
         <div className="mt-[clamp(40px,6vw,80px)] grid gap-8 lg:grid-cols-12 lg:gap-10">

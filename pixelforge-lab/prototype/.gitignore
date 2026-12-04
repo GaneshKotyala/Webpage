@@ -2,3 +2,5 @@ node_modules
 dist
 assets-src
 *.local
+tsconfig.tsbuildinfo
+dist-netlify

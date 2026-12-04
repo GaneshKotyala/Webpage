@@ -1,0 +1,9 @@
+{
+  "name": "pixelforge-lab-qa",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "axe-core": "^4.10.2",
+    "playwright": "^1.49.1"
+  }
+}

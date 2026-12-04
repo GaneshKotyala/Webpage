@@ -7,11 +7,16 @@
 @tailwind utilities;
 
 @layer base {
+  /* A fieldset is at least as wide as its content by default; a horizontal strip inside one would widen the page on phones. */
+  fieldset { min-width: 0; }
   :root {
     --pad: clamp(20px, 4vw, 56px);
     --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+    --svc-open: 104;
     color-scheme: light;
   }
+  @media (min-width: 640px) { :root { --svc-open: 112; } }
+  @media (min-width: 1280px) { :root { --svc-open: 120; } }
   html { -webkit-text-size-adjust: 100%; scroll-padding-top: 80px; }
   body {
     @apply bg-paper text-ink font-sans antialiased;
@@ -54,6 +59,9 @@
   .no-scrollbar { scrollbar-width: none; }
   .no-scrollbar::-webkit-scrollbar { display: none; }
 }
+
+@keyframes pf-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.pf-progress { animation: pf-progress linear forwards; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }

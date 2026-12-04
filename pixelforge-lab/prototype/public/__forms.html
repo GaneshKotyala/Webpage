@@ -1,0 +1,16 @@
+<!doctype html>
+<!-- Not a page: Netlify reads this at deploy time to register the "brief" form rendered by React in
+     src/components/Contact.tsx. Field names must match the ones that component posts. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Form definition</title></head>
+<body>
+  <form name="brief" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input name="bot-field">
+    <input name="name">
+    <input name="business">
+    <input name="email" type="email">
+    <input name="phone" type="tel">
+    <input name="services">
+    <input name="reply">
+    <textarea name="message"></textarea>
+  </form>
+</body></html>

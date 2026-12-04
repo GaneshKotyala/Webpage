@@ -1,0 +1,198 @@
+{
+  "pf-ivory-niche": {
+    "w": 2200,
+    "h": 3300
+  },
+  "pf-wall-stairs": {
+    "w": 2200,
+    "h": 1473
+  },
+  "pf-marble-shadow": {
+    "w": 2200,
+    "h": 1467
+  },
+  "pf-sketches": {
+    "w": 2200,
+    "h": 1467
+  },
+  "pf-columns": {
+    "w": 2200,
+    "h": 3300
+  },
+  "rn-stairs": {
+    "w": 2200,
+    "h": 1444
+  },
+  "rn-stairs-2": {
+    "w": 2200,
+    "h": 1577
+  },
+  "rn-slot": {
+    "w": 2200,
+    "h": 3909
+  },
+  "rn-block": {
+    "w": 2200,
+    "h": 3300
+  },
+  "rn-model-dark": {
+    "w": 2200,
+    "h": 1467
+  },
+  "rn-model-white": {
+    "w": 2200,
+    "h": 1466
+  },
+  "rn-model-white-2": {
+    "w": 2200,
+    "h": 1467
+  },
+  "rn-model-site": {
+    "w": 2200,
+    "h": 1467
+  },
+  "a9-camel-coat": {
+    "w": 2200,
+    "h": 3300
+  },
+  "a9-wool-coat-sea": {
+    "w": 2200,
+    "h": 2750
+  },
+  "a9-trench-street": {
+    "w": 2200,
+    "h": 3298
+  },
+  "a9-men-camel": {
+    "w": 2200,
+    "h": 3300
+  },
+  "a9-men-profile": {
+    "w": 2200,
+    "h": 2933
+  },
+  "a9-beige-suit": {
+    "w": 2200,
+    "h": 2750
+  },
+  "a9-men-knit": {
+    "w": 2200,
+    "h": 3300
+  },
+  "a9-knit-stack": {
+    "w": 2200,
+    "h": 3300
+  },
+  "a9-knit-stack-2": {
+    "w": 2200,
+    "h": 3300
+  },
+  "a9-satchel": {
+    "w": 2200,
+    "h": 1374
+  },
+  "a9-tote-tan": {
+    "w": 2200,
+    "h": 3300
+  },
+  "a9-white-shirt": {
+    "w": 2200,
+    "h": 3444
+  },
+  "a9-rack": {
+    "w": 2200,
+    "h": 3300
+  },
+  "a9-bw-coat": {
+    "w": 2200,
+    "h": 2750
+  },
+  "a9-long-coat": {
+    "w": 2200,
+    "h": 3300
+  },
+  "a9-white-suit": {
+    "w": 2200,
+    "h": 2717
+  },
+  "a9-silhouette": {
+    "w": 2200,
+    "h": 1650
+  },
+  "st-room-olive": {
+    "w": 2200,
+    "h": 3300
+  },
+  "st-room-wood": {
+    "w": 2200,
+    "h": 3300
+  },
+  "st-booth": {
+    "w": 2200,
+    "h": 3300
+  },
+  "st-plate-salad": {
+    "w": 2200,
+    "h": 3300
+  },
+  "st-plate-lamb": {
+    "w": 2200,
+    "h": 1463
+  },
+  "st-plate-scallop": {
+    "w": 2200,
+    "h": 2750
+  },
+  "st-plate-spot": {
+    "w": 2200,
+    "h": 3300
+  },
+  "st-plate-toast": {
+    "w": 2200,
+    "h": 3300
+  },
+  "st-plating": {
+    "w": 2200,
+    "h": 2200
+  },
+  "vd-arch-mirrors": {
+    "w": 2200,
+    "h": 3911
+  },
+  "vd-cut-profile": {
+    "w": 2200,
+    "h": 3300
+  },
+  "vd-plants": {
+    "w": 2200,
+    "h": 3300
+  },
+  "vd-wash": {
+    "w": 2200,
+    "h": 1467
+  },
+  "vd-curl": {
+    "w": 2200,
+    "h": 3915
+  },
+  "vd-serums": {
+    "w": 2200,
+    "h": 1467
+  },
+  "kr-phones-rim": {
+    "w": 2200,
+    "h": 1467
+  },
+  "kr-phones-angle": {
+    "w": 2200,
+    "h": 3298
+  },
+  "kr-phones-flat": {
+    "w": 2200,
+    "h": 1467
+  },
+  "kr-driver": {
+    "w": 2200,
+    "h": 3115
+  }
+}
